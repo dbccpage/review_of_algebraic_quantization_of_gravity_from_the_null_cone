@@ -121,9 +121,9 @@ label,source_kind,pdf_page,source_unit,Rust_coverage,row_or_test,scope
 3.57,family reference,23,page_023_line_046,cross-reference,,
 3.57a,display,22,page_022_line_007,unreplayed,,
 3.57b,display,22,page_022_line_010,unreplayed,,
-3.57c,display,22,page_022_line_015,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
-3.57d,display,22,page_022_line_018,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
-3.57e,display,22,page_022_line_026,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
+3.57c,display,22,page_022_line_015,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals; angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
+3.57d,display,22,page_022_line_018,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals; angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
+3.57e,display,22,page_022_line_026,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals; angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
 3.58,display,22,page_022_line_045,unreplayed,,
 3.59,display,22,page_022_line_056,unreplayed,,
 3.60,family reference,17,page_017_line_063,cross-reference,,
@@ -175,12 +175,12 @@ label,source_kind,pdf_page,source_unit,Rust_coverage,row_or_test,scope
 4.21a,display,30,page_030_line_041,component,6-7,Determinant and tangent metric for the two-coordinate unimodular parametrization.
 4.21b,display,30,page_030_line_044,component,6-7,Determinant and tangent metric for the two-coordinate unimodular parametrization.
 4.21c,display,30,page_030_line_046,component,6-7,Determinant and tangent metric for the two-coordinate unimodular parametrization.
-4.22,display,30,page_030_line_056,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
-4.23,display,31,page_031_line_008,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
-4.24a,display,31,page_031_line_028,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
-4.24b,display,31,page_031_line_037,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
-4.25,display,31,page_031_line_042,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
-4.26,display,31,page_031_line_057,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.22,display,30,page_030_line_056,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.23,display,31,page_031_line_008,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.24a,display,31,page_031_line_028,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.24b,display,31,page_031_line_037,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.25,display,31,page_031_line_042,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
+4.26,display,31,page_031_line_057,component,quantum_clock_agrees_with_both_scalar_channels; quantum_ordering_is_covariant_for_complex_noncommuting_area_data; ordered_clock_recovers_the_noncommuting_rank_one_projector,Ordered positive-matrix clock and fixed-area weights on a finite angular grid and finite complex Hilbert space.
 4.27,display,31,page_031_line_079,unreplayed,,
 4.28,display,31,page_031_line_102,unreplayed,,
 4.29,display,32,page_032_line_021,unreplayed,,
@@ -499,8 +499,8 @@ D.34b,display,73,page_073_line_031,unreplayed,,
 D.34c,display,73,page_073_line_041,unreplayed,,
 D.35,display,73,page_073_line_058,unreplayed,,
 D.36,display,73,page_073_line_072,unreplayed,,
-D.37,display,73,page_073_line_087,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
-D.38,display,73,page_073_line_096,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
+D.37,display,73,page_073_line_087,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals; angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
+D.38,display,73,page_073_line_096,component,angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals; angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude,"Regular axisymmetric sheared sphere with cosmological constant. Evolve normal connection, ingoing expansion and ingoing shear; compare integrated constraints."
 D.39,display,74,page_074_line_008,component,transverse_normal_connection_matches_independent_initial_value_integral,"Integrate the normal connection, assemble the two pieces of the transverse quadratic form and reduce with the declared symplectic scale in a finite radial basis."
 D.40,display,74,page_074_line_022,component,transverse_normal_connection_matches_independent_initial_value_integral,"Integrate the normal connection, assemble the two pieces of the transverse quadratic form and reduce with the declared symplectic scale in a finite radial basis."
 D.41,display,74,page_074_line_035,unreplayed,,

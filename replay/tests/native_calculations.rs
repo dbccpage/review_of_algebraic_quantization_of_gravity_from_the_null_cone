@@ -552,3 +552,81 @@ fn two_boundary_norm_and_product_overlaps_are_computed_separately() {
     assert!(1.0 - medium.retained_probability > 8e-6);
     near(full.retained_probability, 1.0, 0.0, 3e-6);
 }
+
+#[test]
+fn angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude() {
+    use null_cone_replay::characteristic::{integrate, OpticalData};
+    let (end, rate) = (0.75, 0.4);
+    let cone = integrate(
+        end,
+        48,
+        24,
+        0.0,
+        |_| OpticalData {
+            radius: 2.0,
+            slope: 0.8,
+            normal_connection_x: 0.0,
+            ingoing_expansion: -0.5,
+            ingoing_shear_mixed_xx: 0.0,
+        },
+        |u, _| (rate * u, rate),
+    )
+    .unwrap();
+    for (&x, cut) in cone.angles_cos.iter().zip(&cone.final_data) {
+        // γ=(1−x²) rate u. Along each ray r''+k²r=0 independently of
+        // transverse curvature, connection and the integrated cut identities.
+        let k = (1.0 - x * x) * rate;
+        let (sin, cos) = (k * end).sin_cos();
+        let r = if k == 0.0 {
+            2.0 + 0.8 * end
+        } else {
+            2.0 * cos + 0.8 * sin / k
+        };
+        near(cut.radius, r, 1e-11, 1e-13);
+        near(cut.slope, 0.8 * cos - 2.0 * k * sin, 1e-11, 1e-13);
+    }
+}
+
+#[test]
+fn ordered_clock_recovers_the_noncommuting_rank_one_projector() {
+    let a = 0.43_f64;
+    let z = Matrix::from_diagonal(&DVector::from_vec(vec![C::from(a), C::from(-a)]));
+    let d = Matrix::from_row_slice(
+        2,
+        2,
+        &[
+            C::from(1.0),
+            C::new(0.0, -1.0),
+            C::new(0.0, 1.0),
+            C::from(1.0),
+        ],
+    );
+    let cells = [AngularCell {
+        solid_angle: 4.0 * PI,
+        log_density: Matrix::zeros(2, 2),
+    }];
+    // D=2P with P a rank-one projector. The paper's order gives
+    // D exp(2Z) D = 4 cosh(2a) P. The reversed positive factorization
+    // has the same nonzero eigenvalue, but a different eigenspace.
+    let k = (2.0 * a).cosh() / 2.0;
+    let mut term = 1.0;
+    let mut integral = 1.0;
+    for n in 1..=40 {
+        term *= k / f64::from(n);
+        integral += term / f64::from(2 * n + 1);
+    }
+    let expected = id(2) + &d * C::from((integral - 1.0) / 2.0);
+    let mut prior = 1.0;
+    for steps in [32, 64, 128] {
+        let q = quantum::clock_operator(4.0 * PI, 0.0, steps, &cells, |_, _| QuantumShape {
+            z1: z.clone(),
+            dz1: Matrix::zeros(2, 2),
+            dz2: d.clone(),
+        })
+        .unwrap();
+        let err = (&q.clock - &expected).norm();
+        assert!(err < prior / 3.8, "matrix error {err} after {prior}");
+        prior = err;
+    }
+    assert!(prior < 1e-5);
+}

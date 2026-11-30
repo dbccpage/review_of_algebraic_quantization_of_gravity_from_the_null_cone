@@ -51,7 +51,7 @@ The earlier absolute acceptance rule would accept all three, including the wrong
 
 ## Reproduce the audit
 
-From the repository root, with Rust and the Python comparison dependencies installed, run the commands below. The mutation runner uses a temporary copy. It requires each baseline to pass and the named test to fail on the altered code. The three changes conjugate the pair phase, replace a relative error with an absolute error, and omit the derivative of the inverse metric from the connection calculation.
+From the repository root, with Rust and the Python comparison dependencies installed, run the commands below. The mutation runner uses a temporary copy. It requires each baseline to pass and the named test to fail on the altered code. Nine changes exercise the pair phase, relative error, Ricci tensor, focusing sign, noncommuting operator factors, ghost multiplicity, reflecting boundary condition, transverse energy and two-boundary overlap.
 
 ```sh
 python audit/coverage.py --check
@@ -63,4 +63,6 @@ python audit/mutations.py
 
 The earlier edition passed 14 Rust tests, all 32 original Python assertions, all 41 Rust/Python result comparisons, and caught all three deliberate changes. The longer restored Python audit passed its six goals and 12 corruption controls, including its Lean kernel check. [Native values](../replay/verification/rust-results.json) · [Historical audit instructions](../editions/README.md)
 
-The v0.2 standalone run passed **28 Rust tests**, including 14 new calculation tests, and all 41 comparisons with the Python reference. The measured outputs cover five characteristic grids, six input variations and the default coupled examples. [New calculation tests](../replay/tests/native_calculations.rs) · [Measurements](../replay/verification/native-results.json)
+The v0.2.1 standalone suite contains **30 Rust tests**, including 16 calculation tests. A separate Python comparison checks all 41 reference outputs. The measured outputs cover five characteristic grids, six input variations and the default coupled examples. [New calculation tests](../replay/tests/native_calculations.rs) · [Measurements](../replay/verification/native-results.json)
+
+Reversing the sign of affine focusing passed the original integrated characteristic check. The new independent solution for each ray catches it. A second test distinguishes two positive operator orderings with identical spectra by comparing the full complex clock matrix. [Equations and controls](../replay/NATIVE_CALCULATIONS.md#testing-the-sign-and-operator-order)

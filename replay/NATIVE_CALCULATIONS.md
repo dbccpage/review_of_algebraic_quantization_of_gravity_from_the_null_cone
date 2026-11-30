@@ -45,3 +45,11 @@ In Omega Codex use the same commands from `code/rust/sciences/physics/relativity
 | [JT clock and matter](src/jt.rs), (2.4)–(2.5), (2.14)–(2.17) | Integrate a supplied matter flux for the dilaton, then evaluate overlaps and generator shifts of phase-modulated states. The output includes the finite trace compression at the supplied corner charges. |
 
 The receipt includes the full default output, six single-input variations and five characteristic grids. To reproduce a variation, copy the bundled JSON, change only the listed field and pass the copy to `null_cone`. The tests also compare binned occupation counts with explicit enumeration, the undriven cylinder with the Mehler spectrum, and plane-wave variations with independent analytic or finite-difference solutions. [Tests](tests/native_calculations.rs) · [Inputs](fixtures/native_cone.json) · [Results](verification/native-results.json)
+
+## Testing the sign and operator order
+
+On the manufactured data γ(u,x)=(1−x²)κu, each angular ray has its own exact solution of r″=−k²r with k=(1−x²)κ. Replacing focusing by defocusing still satisfied the earlier integrated checks on the sphere. The radius and slope comparison catches the reversal at individual latitudes.
+
+For the ordered quantum clock, choose Z₁=aσ_z and D=∂Z₂=I+σ_y=2P. Then D exp(2Z₁) D=4 cosh(2a)P. Swapping the positive factors preserves the eigenvalues but changes the eigenspace. An independent power-series integral gives every entry of the expected clock, so this test distinguishes the two orderings.
+
+Run `python verification/mutations.py --offline` from the standalone crate with a populated Cargo cache. The runner changes one term at a time in a temporary source copy. Each named test must pass before the change and fail after it. [Test implementations](tests/native_calculations.rs) · [Nine reproducible mutations](verification/mutations.py) · [Observed failures](verification/mutation-results.txt)
