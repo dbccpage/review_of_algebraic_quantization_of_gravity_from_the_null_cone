@@ -630,3 +630,121 @@ fn ordered_clock_recovers_the_noncommuting_rank_one_projector() {
     }
     assert!(prior < 1e-5);
 }
+
+#[test]
+fn sewn_free_particle_keeps_its_divergent_trace() {
+    use null_cone_replay::gluing::Kernel;
+    let free = Kernel::time_slice(
+        &DMatrix::identity(1, 1),
+        &DMatrix::zeros(1, 1),
+        &DVector::zeros(1),
+        1.0,
+        1.0,
+    )
+    .unwrap();
+    for count in [2, 3, 16, 257] {
+        let joined = free.repeat(count).unwrap();
+        near(
+            joined
+                .log_amplitude(&DVector::zeros(1), &DVector::zeros(1))
+                .unwrap(),
+            -0.5 * (2.0 * PI * count as f64).ln(),
+            2e-12,
+            0.0,
+        );
+        assert!(joined
+            .log_trace()
+            .unwrap_err()
+            .contains("translational zero mode"));
+    }
+}
+
+#[test]
+fn free_reflected_double_cannot_normalize_boundary_coefficients() {
+    use null_cone_replay::gluing::Kernel;
+    let free = Kernel::time_slice(
+        &DMatrix::identity(1, 1),
+        &DMatrix::zeros(1, 1),
+        &DVector::zeros(1),
+        1.0,
+        1.0,
+    )
+    .unwrap();
+    assert!(free
+        .boundary_projection([1.0, 1.0], [8, 8])
+        .unwrap_err()
+        .contains("translational zero mode"));
+}
+
+#[test]
+fn closed_gaussian_distinguishes_shared_flat_directions_from_resolved_curvature() {
+    use null_cone_replay::gluing::Kernel;
+    let slice = |k: &DMatrix<f64>, scale: f64| {
+        Kernel::time_slice(
+            &(DMatrix::identity(2, 2) * scale),
+            &(k * scale),
+            &DVector::zeros(2),
+            1.0,
+            1.0,
+        )
+        .unwrap()
+    };
+    let first = DMatrix::from_diagonal(&DVector::from_vec(vec![0.0, 2.0]));
+    let second = DMatrix::from_diagonal(&DVector::from_vec(vec![2.0, 0.0]));
+    let rotated = DMatrix::from_row_slice(2, 2, &[1.0, -1.0, -1.0, 1.0]);
+    for scale in [1e-10, 1.0, 1e10] {
+        let a = slice(&first, scale);
+        assert!(a
+            .repeat(2)
+            .unwrap()
+            .log_trace()
+            .unwrap_err()
+            .contains("translational zero mode"));
+        assert!(a
+            .glue(&slice(&second, scale))
+            .unwrap()
+            .log_trace()
+            .unwrap()
+            .is_finite());
+        assert!(slice(&rotated, scale)
+            .repeat(7)
+            .unwrap()
+            .log_trace()
+            .is_err());
+        let soft = DMatrix::from_diagonal(&DVector::from_vec(vec![1e-17, 2.0]));
+        assert!(slice(&soft, scale)
+            .repeat(2)
+            .unwrap()
+            .log_trace()
+            .unwrap_err()
+            .contains("unresolved"));
+        let resolved = &rotated + DMatrix::identity(2, 2) * 1e-7;
+        assert!(slice(&resolved, scale)
+            .repeat(7)
+            .unwrap()
+            .log_trace()
+            .unwrap()
+            .is_finite());
+    }
+}
+
+#[test]
+fn weak_shear_sources_retain_the_relative_boost_signal() {
+    use null_cone_replay::shear;
+    for (a, b) in [(1e-9, 1e-9), (1e-8, 1e-8), (1e-9, -1e-9)] {
+        let p = shear::pair((1.0, 0.2), (1.0, 0.2), 0.8, 1.0, [a, b], 128).unwrap();
+        let envelope = (-0.5 * (a * a * p.var_left + b * b * p.var_right)).exp();
+        let exact = |g: f64| envelope * (a * b * g).sinh();
+        near(p.expectation, exact(p.cross), 3e-15, 0.0);
+        near(p.boosted_expectation, exact(p.boosted_cross), 3e-15, 0.0);
+        near(
+            p.boosted_expectation - p.expectation,
+            exact(p.boosted_cross) - exact(p.cross),
+            8e-15,
+            0.0,
+        );
+    }
+    let strong = shear::pair((1.0, 0.2), (1.0, 0.2), 0.8, 1.0, [100.0, 100.0], 128).unwrap();
+    assert_eq!(strong.expectation, 0.0);
+    assert_eq!(strong.boosted_expectation, 0.0);
+}

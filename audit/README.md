@@ -63,6 +63,6 @@ python audit/mutations.py
 
 The earlier edition passed 14 Rust tests, all 32 original Python assertions, all 41 Rust/Python result comparisons, and caught all three deliberate changes. The longer restored Python audit passed its six goals and 12 corruption controls, including its Lean kernel check. [Native values](../replay/verification/rust-results.json) · [Historical audit instructions](../editions/README.md)
 
-The v0.2.1 standalone suite contains **30 Rust tests**, including 16 calculation tests. A separate Python comparison checks all 41 reference outputs. The measured outputs cover five characteristic grids, six input variations and the default coupled examples. [New calculation tests](../replay/tests/native_calculations.rs) · [Measurements](../replay/verification/native-results.json)
+The v0.2.2 standalone suite contains **34 Rust tests**, including 20 calculation tests. A separate Python comparison checks all 41 reference outputs. The measured outputs cover five characteristic grids, six input variations and the default coupled examples. [New calculation tests](../replay/tests/native_calculations.rs) · [Measurements](../replay/verification/native-results.json)
 
 Reversing the sign of affine focusing passed the original integrated characteristic check. The new independent solution for each ray catches it. A second test distinguishes two positive operator orderings with identical spectra by comparing the full complex clock matrix. [Equations and controls](../replay/NATIVE_CALCULATIONS.md#testing-the-sign-and-operator-order)

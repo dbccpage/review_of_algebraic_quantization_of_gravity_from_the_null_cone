@@ -19,6 +19,12 @@ fn positive(a: &M) -> Result<Cholesky<f64, Dyn>, String> {
         .ok_or_else(|| "Gaussian integral has a zero or negative direction".into())
 }
 
+// Resolution for cancelling endpoint blocks in a dense n-dimensional form.
+fn endpoint_resolution(left: &M, right: &M, cross: &M) -> f64 {
+    let block_scale = left.amax().max(right.amax()).max(cross.amax());
+    32.0 * f64::EPSILON * left.nrows() as f64 * block_scale
+}
+
 #[derive(Clone)]
 pub struct Kernel {
     left: M,
@@ -27,6 +33,9 @@ pub struct Kernel {
     j_left: V,
     j_right: V,
     log_norm: f64,
+    // Exact coordinate translations of the quadratic action on every input slice.
+    free_axes: Vec<bool>,
+    closure_resolution: f64,
 }
 impl Kernel {
     /// One time slice of the Euclidean action with endpoint trapezoidal
@@ -47,7 +56,12 @@ impl Kernel {
         let left = &cross + k * (delta / (2.0 * hbar));
         let j = source * (delta / (2.0 * hbar));
         let log_norm = 0.5 * (chol.ln_determinant() - n as f64 * (TAU * hbar * delta).ln());
+        let free_axes = (0..n)
+            .map(|i| (0..n).all(|j| k[(i, j)] == 0.0 && k[(j, i)] == 0.0))
+            .collect();
         Ok(Self {
+            free_axes,
+            closure_resolution: endpoint_resolution(&left, &left, &cross),
             right: left.clone(),
             left,
             cross,
@@ -67,11 +81,21 @@ impl Kernel {
         let right_solve = chol.solve(&next.cross);
         let left = &self.left - &self.cross * chol.solve(&self.cross.transpose());
         let right = &next.right - next.cross.transpose() * &right_solve;
+        let cross = &self.cross * right_solve;
         let n = j.len() as f64;
         Ok(Self {
+            free_axes: self
+                .free_axes
+                .iter()
+                .zip(&next.free_axes)
+                .map(|(&a, &b)| a && b)
+                .collect(),
+            closure_resolution: self.closure_resolution
+                + next.closure_resolution
+                + endpoint_resolution(&left, &right, &cross),
             left: (&left + left.transpose()) * 0.5,
             right: (&right + right.transpose()) * 0.5,
-            cross: &self.cross * right_solve,
+            cross,
             j_left: &self.j_left + &self.cross * &linear,
             j_right: &next.j_right + next.cross.transpose() * &linear,
             log_norm: finite(
@@ -119,7 +143,21 @@ impl Kernel {
     }
 
     pub fn log_trace(&self) -> Result<f64, String> {
-        let chol = positive(&(&self.left + &self.right - &self.cross - self.cross.transpose()))?;
+        // A linear source along a flat real direction still gives a divergent integral.
+        if self.free_axes.iter().any(|&flat| flat) {
+            return Err("closed Gaussian has a translational zero mode".into());
+        }
+        let closed = &self.left + &self.right - &self.cross - self.cross.transpose();
+        // Use the scales before cancellation, including the blocks of earlier slices.
+        // The shifted form is only a resolution check. The integral uses the original.
+        let mut resolved = closed.clone();
+        for i in 0..resolved.nrows() {
+            resolved[(i, i)] -= self.closure_resolution;
+        }
+        positive(&resolved).map_err(|_| {
+            "closed Gaussian is nonpositive or its positivity is unresolved at endpoint precision"
+        })?;
+        let chol = positive(&closed)?;
         let j = &self.j_left + &self.j_right;
         finite(
             self.log_norm
@@ -164,6 +202,8 @@ impl Kernel {
             j_left: self.j_right.clone(),
             j_right: self.j_left.clone(),
             log_norm: self.log_norm,
+            free_axes: self.free_axes.clone(),
+            closure_resolution: self.closure_resolution,
         };
         let log_double = self.glue(&reflected)?.log_trace()?;
         let b = M::from_row_slice(

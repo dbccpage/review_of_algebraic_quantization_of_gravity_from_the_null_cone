@@ -147,7 +147,7 @@
     "smeared_boost": {
       "G_LR": -0.2519838011792916,
       "boosted_G_LR": -0.2158542181062484,
-      "sine_response": 0.00015264112243379424
+      "sine_response": 0.00015264112243381376
     },
     "two_boundary_projection": [
       {

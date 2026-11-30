@@ -100,9 +100,12 @@ pub fn pair(
     let vr = c_perp * variance / right.1.powi(2);
     let [a, b] = sources;
     let sine_pair = |g: f64| {
-        let diagonal = a * a * vl + b * b * vr;
-        let mixed = 2.0 * a * b * g;
-        0.5 * ((-0.5 * (diagonal - mixed)).exp() - (-0.5 * (diagonal + mixed)).exp())
+        let damping = 0.5 * (a * a * vl + b * b * vr);
+        let mixed = a * b * g;
+        let magnitude = mixed.abs();
+        // exp(-damping) sinh(mixed), retaining weak sources and avoiding sinh overflow.
+        let difference = -(-2.0 * magnitude).exp_m1();
+        (0.5 * difference * (magnitude - damping).exp()).copysign(mixed)
     };
     let g = cross(1.0);
     let gb = cross(boost);
