@@ -199,16 +199,20 @@ def main():
         "--reference",
         type=Path,
         default=Path(__file__).parent / "reference",
-        help="directory containing the pinned 7_paper_rewritten_checks.py and its fixture",
+        help="directory containing the pinned review script and its fixture",
     )
     args = p.parse_args()
     directory = args.reference.resolve()
     hashes = json.loads(Path(__file__).with_name("reference_hashes.json").read_text())
+    script = directory / "paper_rewritten_checks.py"
+    if not script.is_file():
+        script = directory / "7_paper_rewritten_checks.py"  # historical Omega Codex layout
     for name, expected in hashes.items():
-        if hashlib.sha256((directory / name).read_bytes()).hexdigest() != expected:
+        path = script if name == "paper_rewritten_checks.py" else directory / name
+        if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(f"unrecognized reference bytes for {name}")
     spec = importlib.util.spec_from_file_location(
-        "original", directory / "7_paper_rewritten_checks.py"
+        "original", script
     )
     reference = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(reference)

@@ -1,0 +1,7 @@
+numpy>=2
+scipy
+sympy
+pydantic>=2,<3
+PyMuPDF
+pypdf
+PyYAML

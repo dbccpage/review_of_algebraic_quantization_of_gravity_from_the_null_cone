@@ -21,10 +21,10 @@ The standalone distribution includes the original reconstruction script, its exa
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/compare.py results.json
-(cd lean && lean 8_proofs.lean)
+(cd lean && lean proofs.lean)
 ```
 
-The reference environment used Python 3.12. The Lean file uses core Lean 4.33.0. Its 18 printed dependency reports are in [lean-axioms.txt](verification/lean-axioms.txt). For example, the spectral Markov helper bounds low-energy rank given a finite spectral carrier, orthonormal weights and an expectation cap. The Gram helper checks the residual for the displayed integer fixture. The audited declarations use combinations of `propext` and `Quot.sound`, with some using neither. [Lean statements](lean/8_proofs.lean) · [Recorded Rust values](verification/rust-results.json)
+The reference environment used Python 3.12. The Lean file uses core Lean 4.33.0. Its 18 printed dependency reports are in [lean-axioms.txt](verification/lean-axioms.txt). For example, the spectral Markov helper bounds low-energy rank given a finite spectral carrier, orthonormal weights and an expectation cap. The Gram helper checks the residual for the displayed integer fixture. The audited declarations use combinations of `propext` and `Quot.sound`, with some using neither. [Lean statements](lean/proofs.lean) · [Recorded Rust values](verification/rust-results.json)
 
 ## What is compared
 
@@ -42,4 +42,6 @@ For the cylinder control, take energies `n = 1, 2, …`, degeneracy `2^n` and in
 
 ## Source and attribution
 
-The Python checks, Lean file and finite fixture were taken from the Omega Codex review at revision `cb99e5b259612dbc20867cbd98bad1114af8ea86`. The Rust is an independent implementation of those calculations. The source package includes its original [license](LICENSE). The manuscript and its transcription are available separately. A reader with the pinned Markdown transcription can run `cargo run --locked -p null-cone-replay -- source PATH/3_paper.md` to verify the edition hash and nine cited passages. The resulting report concerns source attribution. [Review source](https://github.com/dbccpage/omega_codex/tree/cb99e5b259612dbc20867cbd98bad1114af8ea86/experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone)
+The Python checks, Lean file and finite fixture were taken from the Omega Codex review at revision `cb99e5b259612dbc20867cbd98bad1114af8ea86`. The Rust is an independent implementation of those calculations. The source package includes its original [license](LICENSE). From this directory run `cargo run --locked -p null-cone-replay -- source ../notes/paper.md` to verify the edition hash and nine cited passages. The resulting report concerns source attribution. [Review source](https://github.com/dbccpage/omega_codex/tree/cb99e5b259612dbc20867cbd98bad1114af8ea86/experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone)
+
+The [calculation audit](../audit/README.md) documents the independent oscillator, null-generator, thermal and tensor tests and the precision limits of the quadrature.

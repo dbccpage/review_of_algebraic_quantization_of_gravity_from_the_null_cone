@@ -1,0 +1,1662 @@
+schema_version: 0.1.0
+kind: paper
+mode: captured
+document_id: chandrasekaran_null_cone_20261123
+source:
+  format: pdf
+  path: 3_paper.pdf
+  sha256: d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af
+  bytes: 1979526
+  page_count: 83
+  version_note: arXiv:2611.34924v1 [hep-th] 25 Nov 2026; internal manuscript date
+    November 23, 2026.
+metadata:
+  title:
+    source_value: An algebraic quantization of gravity from the null cone
+    value: An algebraic quantization of gravity from the null cone
+    state: source_stated
+    source_unit_ids:
+    - page_001_line_001
+    external_evidence: []
+    note: ''
+  doi:
+    source_value: null
+    value: null
+    state: not_supplied
+    source_unit_ids: []
+    external_evidence: []
+    note: No DOI printed on preprint.
+  venue:
+    source_value: arXiv:2611.34924v1 [hep-th]
+    value: arXiv:2611.34924v1 [hep-th]
+    state: source_stated
+    source_unit_ids: []
+    external_evidence: []
+    note: Vertical margin stamp on p. 1.
+  authors:
+  - id: author_chandrasekaran
+    name:
+      source_value: Venkatesa Chandrasekaran
+      value: Venkatesa Chandrasekaran
+      state: source_stated
+      source_unit_ids:
+      - page_001_line_002
+      external_evidence: []
+      note: ''
+    email:
+      source_value: venc@stanford.edu
+      value: venc@stanford.edu
+      state: source_stated
+      source_unit_ids: []
+      external_evidence: []
+      note: Footnote * on p. 1.
+    affiliation_ids:
+    - affiliation_stanford_litp
+  affiliations:
+  - id: affiliation_stanford_litp
+    name:
+      source_value: Leinweber Institute for Theoretical Physics, Stanford University,
+        Stanford, CA 94305, USA
+      value: Leinweber Institute for Theoretical Physics, Stanford University, Stanford,
+        CA 94305, USA
+      state: source_stated
+      source_unit_ids:
+      - page_001_line_003
+      external_evidence: []
+      note: ''
+  dates:
+  - role: manuscript_date
+    precision: day
+    value: '2026-11-23'
+    state: source_stated
+  - role: arxiv_submission
+    precision: day
+    value: '2026-11-25'
+    state: source_stated
+pages:
+- page_index: 0
+  page_number: 1
+  printed_label: '1'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3289
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: ''
+- page_index: 1
+  page_number: 2
+  printed_label: '2'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 4133
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 2
+  page_number: 3
+  printed_label: '3'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 5257
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 3
+  page_number: 4
+  printed_label: '4'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 5449
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 4
+  page_number: 5
+  printed_label: '5'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3970
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 5
+  page_number: 6
+  printed_label: '6'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3393
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 6
+  page_number: 7
+  printed_label: '7'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2271
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 7
+  page_number: 8
+  printed_label: '8'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2412
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 8
+  page_number: 9
+  printed_label: '9'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3379
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 9
+  page_number: 10
+  printed_label: '10'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3118
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 10
+  page_number: 11
+  printed_label: '11'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3926
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 11
+  page_number: 12
+  printed_label: '12'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 1811
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: Page 12 contains Figures 7-8; pypdf extracts clipped TikZ text-layer ghosts
+    whereas PyMuPDF respects clip paths.
+- page_index: 12
+  page_number: 13
+  printed_label: '13'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2400
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 13
+  page_number: 14
+  printed_label: '14'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2972
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 14
+  page_number: 15
+  printed_label: '15'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2460
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 15
+  page_number: 16
+  printed_label: '16'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2933
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 16
+  page_number: 17
+  printed_label: '17'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 4330
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 17
+  page_number: 18
+  printed_label: '18'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2181
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 18
+  page_number: 19
+  printed_label: '19'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2863
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 19
+  page_number: 20
+  printed_label: '20'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2414
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 20
+  page_number: 21
+  printed_label: '21'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3272
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 21
+  page_number: 22
+  printed_label: '22'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3246
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 22
+  page_number: 23
+  printed_label: '23'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2412
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 23
+  page_number: 24
+  printed_label: '24'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 4502
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 24
+  page_number: 25
+  printed_label: '25'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3397
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 25
+  page_number: 26
+  printed_label: '26'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2695
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 26
+  page_number: 27
+  printed_label: '27'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3536
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 27
+  page_number: 28
+  printed_label: '28'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2802
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 28
+  page_number: 29
+  printed_label: '29'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3419
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 29
+  page_number: 30
+  printed_label: '30'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2125
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 30
+  page_number: 31
+  printed_label: '31'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2647
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 31
+  page_number: 32
+  printed_label: '32'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2662
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 32
+  page_number: 33
+  printed_label: '33'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3356
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 33
+  page_number: 34
+  printed_label: '34'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3947
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 34
+  page_number: 35
+  printed_label: '35'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3462
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 35
+  page_number: 36
+  printed_label: '36'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3020
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 36
+  page_number: 37
+  printed_label: '37'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3343
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 37
+  page_number: 38
+  printed_label: '38'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3256
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 38
+  page_number: 39
+  printed_label: '39'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3686
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 39
+  page_number: 40
+  printed_label: '40'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 1729
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 40
+  page_number: 41
+  printed_label: '41'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2773
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 41
+  page_number: 42
+  printed_label: '42'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2943
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 42
+  page_number: 43
+  printed_label: '43'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 1981
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 43
+  page_number: 44
+  printed_label: '44'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3297
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 44
+  page_number: 45
+  printed_label: '45'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3631
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 45
+  page_number: 46
+  printed_label: '46'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 1346
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 46
+  page_number: 47
+  printed_label: '47'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2435
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 47
+  page_number: 48
+  printed_label: '48'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3024
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: Page 48 interleaves footnote equation labels (5.60)-(5.61) in fn.23 and (5.63)-(5.64)
+    in fn.24 between (5.59), (5.62), (5.65).
+- page_index: 48
+  page_number: 49
+  printed_label: '49'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2990
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 49
+  page_number: 50
+  printed_label: '50'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3838
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 50
+  page_number: 51
+  printed_label: '51'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2828
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 51
+  page_number: 52
+  printed_label: '52'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2876
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 52
+  page_number: 53
+  printed_label: '53'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3036
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 53
+  page_number: 54
+  printed_label: '54'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3166
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 54
+  page_number: 55
+  printed_label: '55'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2797
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 55
+  page_number: 56
+  printed_label: '56'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2217
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 56
+  page_number: 57
+  printed_label: '57'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2181
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 57
+  page_number: 58
+  printed_label: '58'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2309
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 58
+  page_number: 59
+  printed_label: '59'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2480
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 59
+  page_number: 60
+  printed_label: '60'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2043
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 60
+  page_number: 61
+  printed_label: '61'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2393
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 61
+  page_number: 62
+  printed_label: '62'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2257
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 62
+  page_number: 63
+  printed_label: '63'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2387
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 63
+  page_number: 64
+  printed_label: '64'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3022
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 64
+  page_number: 65
+  printed_label: '65'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3090
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 65
+  page_number: 66
+  printed_label: '66'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3004
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 66
+  page_number: 67
+  printed_label: '67'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2845
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 67
+  page_number: 68
+  printed_label: '68'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2849
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 68
+  page_number: 69
+  printed_label: '69'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3282
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 69
+  page_number: 70
+  printed_label: '70'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3104
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 70
+  page_number: 71
+  printed_label: '71'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3106
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 71
+  page_number: 72
+  printed_label: '72'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3257
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 72
+  page_number: 73
+  printed_label: '73'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2398
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 73
+  page_number: 74
+  printed_label: '74'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2752
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 74
+  page_number: 75
+  printed_label: '75'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2714
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 75
+  page_number: 76
+  printed_label: '76'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2883
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 76
+  page_number: 77
+  printed_label: '77'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 2663
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 77
+  page_number: 78
+  printed_label: '78'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3303
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 78
+  page_number: 79
+  printed_label: '79'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3572
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text
+  note: ''
+- page_index: 79
+  page_number: 80
+  printed_label: '80'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3238
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: ''
+- page_index: 80
+  page_number: 81
+  printed_label: '81'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3805
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: ''
+- page_index: 81
+  page_number: 82
+  printed_label: '82'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 3908
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: ''
+- page_index: 82
+  page_number: 83
+  printed_label: '83'
+  geometry:
+    mediabox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    cropbox:
+    - 0.0
+    - 0.0
+    - 612.0
+    - 792.0
+    rotation: 0
+  character_count: 728
+  extraction_tool: PyMuPDF/1.27.1
+  state: extracted_text_verified_against_pdf_render
+  note: ''
+correction_requests: []
+lookup_log: []
+coverage:
+  every_pdf_page_represented: true
+  all_conversion_checks_complete: false
+  scope_note: All 83 pages captured with exact geometry and PyMuPDF text; mathematical
+    displays verified directly from PDF page renders during dissection.

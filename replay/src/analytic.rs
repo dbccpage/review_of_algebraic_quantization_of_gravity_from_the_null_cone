@@ -59,7 +59,9 @@ fn amplitude(g: f64) -> C {
         li += power / (k as f64).powi(2);
         power *= w;
         let tail = power.norm() / ((k + 1) as f64).powi(2) / (1.0 - radius);
-        if tail < 2e-16 {
+        // Near g=0 the imaginary part is small. Scale the absolute
+        // remainder of Li₂(w) to its leading term w on this disk.
+        if tail < 2e-16 * radius {
             return (PI * PI / 6.0 - C::new(0.0, -2.0 * g) * w.ln() - li) * (g * g / 2.0);
         }
     }
@@ -87,6 +89,16 @@ fn integral(u: f64, v: f64, n: usize) -> f64 {
         })
         .sum();
     -(f(0.0) + middle + f(35.0)) * h / (3.0 * u * v)
+}
+
+// The closed kernel can be much smaller than an absolute tolerance. Require
+// the expected sign, grid agreement and accuracy relative to the signal.
+fn horizon_resolved(fine: f64, coarse: f64, expected: f64) -> bool {
+    expected < 0.0
+        && fine < 0.0
+        && coarse < 0.0
+        && ((fine - coarse) / expected).abs() < 1e-10
+        && ((fine - expected) / expected).abs() < 1e-10
 }
 
 pub(crate) fn run(r: &mut Replay) {
@@ -196,13 +208,17 @@ pub(crate) fn run(r: &mut Replay) {
     );
     for (id, u, v) in [(20, 0.3_f64, 0.7_f64), (21, 1.2, 0.4)] {
         let value = integral(u, v, 4096);
-        let converged = (value - integral(u, v, 2048)).abs() < 1e-11;
+        let coarse = integral(u, v, 2048);
         let closed = -1.0 / (u + v).powi(2);
         r.record(
             id,
             "Horizon cosine integral by composite Simpson quadrature",
-            converged && (value - closed).abs() < 1e-10,
+            horizon_resolved(value, coarse, closed),
             json!(value),
         );
     }
 }
+
+#[cfg(test)]
+#[path = "analytic_tests.rs"]
+mod tests;

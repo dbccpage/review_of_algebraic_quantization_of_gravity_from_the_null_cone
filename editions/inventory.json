@@ -1,0 +1,182 @@
+{
+  "directory": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone",
+  "revisions": {
+    "main": "b22e001fd996014edbd541f32450516130f83bb3",
+    "review": "cb99e5b259612dbc20867cbd98bad1114af8ea86"
+  },
+  "files": [
+    {
+      "source": "1_README.md",
+      "public": "notes/README.md",
+      "main": "35903da93fa5bba33a6a8ca8d4312705417be13d4ec2b66e1d9e259b0ad8aef3",
+      "review": "eb721b40a30d14b06442c1e078f0617050ae690a84144fc3409b42087760d914"
+    },
+    {
+      "source": "2_dag.json",
+      "public": "notes/dag.json",
+      "main": "321e34c601ac3e36427c10f9f1afffe50b6d727f51ea5587b785748ca61b61d0",
+      "review": "434db0d7663aca9b9af0543ae70beafcaaa1eef8fc68af8f00022e9aa4597c15"
+    },
+    {
+      "source": "3_paper.md",
+      "public": "notes/paper.md",
+      "main": "510e2e906d4eac3796661fa5e56a4a17c2fd58255c25507330b2accf71fa5737",
+      "review": "510e2e906d4eac3796661fa5e56a4a17c2fd58255c25507330b2accf71fa5737"
+    },
+    {
+      "source": "3_paper.pdf",
+      "public": "notes/paper.pdf",
+      "main": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
+      "review": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af"
+    },
+    {
+      "source": "4_replies.md",
+      "public": "notes/replies.md",
+      "main": "1fa2c66097821300ce87b2887c6db671a8c46f8bcf8d39b249fbad476302c612",
+      "review": "04924ade16c46170b10cf6a276a11f45d169fd1ccc6591bd7ef80d3f64a1e553"
+    },
+    {
+      "source": "5_dissection.md",
+      "public": "notes/dissection.md",
+      "main": "401e7fbcc02624b58e79c90f888d5aad1915b4e39d8dcd152e39abe14e013c4b",
+      "review": "e446713b8a74fdf8c69dc392bd5e734d9bd4b7a7d0fa4b16008381f54a7d0765"
+    },
+    {
+      "source": "5_dissection.pdf",
+      "public": "notes/dissection.pdf",
+      "main": "430a44893b827988ae2cb27572e845a9295c389fcd552ca5d0fcc990387c4d78",
+      "review": "54c49a4cbdd163ad5341674f0b5f6fe1d72966ca1da735e55d70c2fd119652b9"
+    },
+    {
+      "source": "6_review_for_the_authors.md",
+      "public": "notes/review_for_the_authors.md",
+      "main": "cb83cf8d7bcc9e1ccc08a9f0548910f567c525cad4c7cd409278617da10525ac",
+      "review": "31205d81884f11bc48b441e21d6a17a8377103cb2bc726a4f1e2431a1da3346e"
+    },
+    {
+      "source": "7_paper_rewritten.md",
+      "public": "notes/paper_rewritten.md",
+      "main": "a346c1912ef2a886a201b67e1c30eaba2892fbbd4c7ecc8d890aa028658648fb",
+      "review": "d393aa1254bd93e84776c1da9fa22a573185c3c0bab2e530bb6ce6212a0779de"
+    },
+    {
+      "source": "7_paper_rewritten_checks.py",
+      "public": "notes/paper_rewritten_checks.py",
+      "main": "064e8ad152e6de7cc3f65ad2bb6c99f57d8594c657194631f3679f3d584dacb3",
+      "review": "691dda2eab837c94ea2be28e8d34ad8045ef86aa0e79ce9e847c8fd8893cc4cd"
+    },
+    {
+      "source": "8_checks.py",
+      "public": "notes/checks.py",
+      "main": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+      "review": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1"
+    },
+    {
+      "source": "8_proofs.lean",
+      "public": "notes/proofs.lean",
+      "main": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "review": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a"
+    },
+    {
+      "source": "records/check_execution_receipt.json",
+      "public": "notes/records/check_execution_receipt.json",
+      "main": "eb0943db89f0f6e13e08eb1ec574756fdc5417e9fec4016be0511563e3ba3e4b",
+      "review": "8bd083008a30acb22851680f90bda8f25b970de81f5ba34389914a1c0bc251aa"
+    },
+    {
+      "source": "records/claim_dag.json",
+      "public": "notes/records/claim_dag.json",
+      "main": "e629c4dd0b770de0d9da747efd905125802cca99128300ca0b2593111da19464",
+      "review": "be3f3b3b1eee0844a94380b4d8349c887fdd03626246a9c8145fecc8a7fbd2d0"
+    },
+    {
+      "source": "records/claim_dag_validation_receipt.json",
+      "public": "notes/records/claim_dag_validation_receipt.json",
+      "main": "5a321f6851d57c1c4549a3e066fc94e1da0925bf610200b1cebb40ebd9699754",
+      "review": "a31fae406add9106d6ac2d69178f80b5d0a2e9a0a1e4773cfb445cee11431da9"
+    },
+    {
+      "source": "records/dissection_contact_sheet.png",
+      "public": "notes/records/dissection_contact_sheet.png",
+      "main": "32e5b8048b7f7101a7975f417887e29548abd6484fc61ab6789d0552e98c5729",
+      "review": "b78fbb1e1546c83283e584dd8c02e30cffa51536d42d388df840084733aa46f7"
+    },
+    {
+      "source": "records/gram_example.json",
+      "public": "notes/records/gram_example.json",
+      "main": "41a8db69551ada0740843c278464ac04abb6f93ff718a96715e7f6d9bfb9db85",
+      "review": "41a8db69551ada0740843c278464ac04abb6f93ff718a96715e7f6d9bfb9db85"
+    },
+    {
+      "source": "records/paper_intake.yaml",
+      "public": "notes/records/paper_intake.yaml",
+      "main": "01644520155c97f0fc979da1b24fc480bd0efaaf2df93b6c38f61e4343c7d42e",
+      "review": "01644520155c97f0fc979da1b24fc480bd0efaaf2df93b6c38f61e4343c7d42e"
+    },
+    {
+      "source": "records/reader_design_conformance.json",
+      "public": "notes/records/reader_design_conformance.json",
+      "main": "7780b66b9de6e41ef19b6235a8ed3a01c3fe317c296d078a2f61a886d8b5bff5",
+      "review": "97b1b66789674ef3026c36ea9d8f0314db54df52e014d654f75a2454cef67f49"
+    },
+    {
+      "source": "records/reader_pdf_validation.json",
+      "public": "notes/records/reader_pdf_validation.json",
+      "main": "273f44c6039371382feff530504181c67bf571b1d6853d14b8aa22487ba60b97",
+      "review": "f32c13a3882211e8de8a9250010dcf5db3d5f8c6237bf7da677c822f2bb377ac"
+    },
+    {
+      "source": "records/reference_ledger.yaml",
+      "public": "notes/records/reference_ledger.yaml",
+      "main": "6b4d2fd74f20d1aac9671b17760d20799b75769cb79f850cd93a08d843dc4855",
+      "review": "6b4d2fd74f20d1aac9671b17760d20799b75769cb79f850cd93a08d843dc4855"
+    },
+    {
+      "source": "records/source_manifest.json",
+      "public": "notes/records/source_manifest.json",
+      "main": "a53ad4ee8d47e59c5d87f68771cccb8dcaa01203dca48e0e772e16fa16183f98",
+      "review": "a53ad4ee8d47e59c5d87f68771cccb8dcaa01203dca48e0e772e16fa16183f98"
+    },
+    {
+      "source": "records/source_units.jsonl",
+      "public": "notes/records/source_units.jsonl",
+      "main": "56b784ad6957ed301e7180dcaf429308295b3ce300e0a6de8a22051a69f59d79",
+      "review": "56b784ad6957ed301e7180dcaf429308295b3ce300e0a6de8a22051a69f59d79"
+    },
+    {
+      "source": "records/transcription_notes.json",
+      "public": "notes/records/transcription_notes.json",
+      "main": "9863044fede8fc68b680043c7d963676741668360aac4a670aec0f030feca8ef",
+      "review": "9863044fede8fc68b680043c7d963676741668360aac4a670aec0f030feca8ef"
+    },
+    {
+      "source": "records/typed_claim_reviews.json",
+      "public": "notes/records/typed_claim_reviews.json",
+      "main": "f1b0c76cebabd7545dc1131d7245b9dd181f8e017e88b01dbc18b4682fa43f29",
+      "review": "820efebbb08ff078478364aba3a526eba7e2845fa7747298a08a5740460772c8"
+    },
+    {
+      "source": "scripts/build_paper_edition.py",
+      "public": "notes/scripts/build_paper_edition.py",
+      "main": "bdbb7286fa698e4d2a2c15548cf1a2e69af562d23fb6a6faf2ae880232e4df19",
+      "review": "bdbb7286fa698e4d2a2c15548cf1a2e69af562d23fb6a6faf2ae880232e4df19"
+    },
+    {
+      "source": "scripts/build_records.py",
+      "public": "notes/scripts/build_records.py",
+      "main": "8685cbda4abc0e59ac3d2f1d02cdcb6c4252d2495ce13ca59dc8fddc2b9eaddd",
+      "review": "4116c7ded9892fd4d3f4079304b0a5657975be24f3cb6afd0d93a96121be35b4"
+    },
+    {
+      "source": "scripts/gram_audit.py",
+      "public": "notes/scripts/gram_audit.py",
+      "main": "b3fc3b9b9f530bbd8b95e4494f09cefa47020063f4a84ff057696da518c86592",
+      "review": "b3fc3b9b9f530bbd8b95e4494f09cefa47020063f4a84ff057696da518c86592"
+    }
+  ],
+  "support": {
+    "source": "apps/codex_papers/domain/models/paper_typing.py",
+    "public": "editions/paper_typing.py",
+    "sha256": "53179bd41e3f7b036ea2b002219fd98ae656a8dde56ff438c5a2ea2f48647f76"
+  }
+}

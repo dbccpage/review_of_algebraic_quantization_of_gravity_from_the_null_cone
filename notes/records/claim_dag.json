@@ -1,0 +1,279 @@
+[
+  {
+    "type": "node",
+    "id": "paper_source",
+    "title": "Chandrasekaran 2026 null-cone paper (3_paper.pdf)",
+    "kind": "paper",
+    "artifact": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf",
+      "sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
+      "anchor": "pp.1-83"
+    },
+    "scope": "Pinned 83-page source PDF (manuscript 2026-11-23; arXiv:2611.34924v1 2026-11-25)."
+  },
+  {
+    "type": "node",
+    "id": "paper_dissection",
+    "title": "Six-section back-to-front reader dissection (5_dissection.md)",
+    "kind": "paper",
+    "artifact": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/5_dissection.md",
+      "sha256": "e446713b8a74fdf8c69dc392bd5e734d9bd4b7a7d0fa4b16008381f54a7d0765",
+      "anchor": "sections_1_to_6"
+    },
+    "scope": "Reader-facing dissection bound to 3_paper.md, source_units.jsonl, and 8_checks.py."
+  },
+  {
+    "type": "node",
+    "id": "ref_ledger_node",
+    "title": "Bidirectional 84-reference ledger",
+    "kind": "paper",
+    "artifact": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/reference_ledger.yaml",
+      "sha256": "6b4d2fd74f20d1aac9671b17760d20799b75769cb79f850cd93a08d843dc4855",
+      "anchor": "refs_1_to_84"
+    },
+    "scope": "Full relational pointer join against source_units.jsonl; primary-source support separate."
+  },
+  {
+    "type": "node",
+    "id": "py_checker_owner",
+    "title": "Deterministic SymPy/NumPy/SciPy/Fraction replay suite (8_checks.py)",
+    "kind": "python",
+    "artifact": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
+      "sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
+      "anchor": "main_replay"
+    },
+    "scope": "Executable symbolic, numerical, relational-custody, and receipt-bound evaluation suite."
+  },
+  {
+    "type": "node",
+    "id": "obl_uv_clock_domain",
+    "title": "Establish Gaussian overlap with the limiting clock support as field cutoffs are removed",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "C7b distinguishes the monotone limit (C.13) from the noncommuting state estimate in Footnote 18."
+  },
+  {
+    "type": "node",
+    "id": "obl_angular_focusing_projector",
+    "title": "Determine the spectral consequences of the independent Appendix D.3 focusing check",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "C7 separates classical angular concentration in (D.50)-(D.55) from spectral bounds for the clock."
+  },
+  {
+    "type": "node",
+    "id": "obl_diamond_finite_dim",
+    "title": "Establish compatible gluing of projected data under a relative boost and convergence of closed cycles",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "Addresses C8/C8a without presupposing Tr(exp(-s)) < oo (already equivalent to dim H_D < oo)."
+  },
+  {
+    "type": "node",
+    "id": "obl_ads_disjoint_and_wormhole",
+    "title": "Supply independent AdS trace-class proof (5.45) and derive two-boundary pairing (5.71)",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "Addresses C9, C10, and C12: 2p(1-p)Z_beta equivalence on AdS sqcup D and Parseval premise (5.71)."
+  },
+  {
+    "type": "node",
+    "id": "obl_hadamard_counterterms",
+    "title": "Specify the conserved renormalized coincident graviton tensor in (6.13)",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "C13 asks which finite local terms yield a conserved tensor after Appendix D.2 subtraction."
+  },
+  {
+    "type": "node",
+    "id": "obl_appendix_e3_axiom5",
+    "title": "Identify the earlier dimension, trace and closure results used in Appendix E.3",
+    "kind": "obligation",
+    "artifact": null,
+    "scope": "Addresses C14: Appendix E.3 inherits unresolved obligations (5.39c), (5.45), and single-boundary closure."
+  },
+  {
+    "type": "edge",
+    "id": "edge_source_to_dissection",
+    "from": "paper_source",
+    "to": "paper_dissection",
+    "kind": "source_relationship",
+    "owner": null,
+    "input_contract": "Pinned 83-page PDF and 6,614 source_units.jsonl records",
+    "output_contract": "6-section reader dissection and deterministic 3_paper.md",
+    "oracle": null,
+    "negative_control": "Fabricated 3_paper.md line or truncated source_units.jsonl caught by 8_checks.py",
+    "premises": null,
+    "scope": "Deterministic page reconstruction and quote-fidelity custody.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_source_to_refs",
+    "from": "paper_source",
+    "to": "ref_ledger_node",
+    "kind": "source_relationship",
+    "owner": null,
+    "input_contract": "Bibliography pp.80-83 and 141 in-text citations in source_units.jsonl",
+    "output_contract": "Relational 84-entry reference_ledger.yaml",
+    "oracle": null,
+    "negative_control": "Target 999, missing source_unit_id, or forged reverse citation_ids caught by 8_checks.py",
+    "premises": null,
+    "scope": "Full relational pointer join; primary-source claim support separate.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_dissection_to_checker",
+    "from": "paper_dissection",
+    "to": "py_checker_owner",
+    "kind": "implemented_finite_route",
+    "owner": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
+      "sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
+      "anchor": "main_replay"
+    },
+    "input_contract": "26 layered claims + 5_dissection.md + 6_review_for_the_authors.md",
+    "output_contract": "ALL PASS exit 0, check_execution_receipt.json, and Lean 4 standard-axiom check",
+    "oracle": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "anchor": "NullConeAudit"
+    },
+    "negative_control": "8_checks.py --selftest catches all 12 corruption, staleness, Gram, and arithmetic traps",
+    "premises": {
+      "question": "Do the algebraic identities, contour integrals, finite-carrier lemmas, and custody joins hold as stated?",
+      "scalar": "Exact rationals (SymPy/Fraction/Lean 4 Nat-Int) and IEEE-754 quadrature cross-checks to 1e-10",
+      "quotient": "Modulo pure-state extension and fixed-resolution regulator L",
+      "positivity": "Cauchy-Schwarz, positive DeWitt metric (4.21c), and PSD Schur complements verified",
+      "composition": "26 layered claims compose via depends_on into 6 goals in 2_dag.json",
+      "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline"
+    },
+    "scope": "Finite/symbolic verification of local calculations, bounded countermodels, and custody joins.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_obl_uv_clock",
+    "from": "paper_dissection",
+    "to": "obl_uv_clock_domain",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Clock on M in (C.11)-(C.14), finite-mode Wigner estimate and Footnote 18",
+    "output_contract": "Gaussian support estimate after removing angular and radial cutoffs",
+    "oracle": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "anchor": "NullConeAudit"
+    },
+    "negative_control": "zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass, and f_N(L)=N/(L+N) witness",
+    "premises": null,
+    "scope": "Upstream operator-domain and cutoff-removal obligation (C7b).",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_obl_angular_focus",
+    "from": "paper_dissection",
+    "to": "obl_angular_focusing_projector",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Independent one-loop focusing bound and nonlinear classical concentration estimates",
+    "output_contract": "Quantum spectral consequences, if any, for the actual clock",
+    "oracle": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "anchor": "NullConeAudit"
+    },
+    "negative_control": "Model two-cutoff counts, generic noncommuting projections and conditional spectral Markov rank bound",
+    "premises": null,
+    "scope": "Independent diagnostic C7. The main cycle argument C8 has separate hypotheses.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_uv_to_diamond_dim",
+    "from": "obl_uv_clock_domain",
+    "to": "obl_diamond_finite_dim",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Non-trivial limiting clock space H_D in (5.19)",
+    "output_contract": "Compatible projected data at the boosted cut and convergence of closed cycles (5.38)-(5.39c)",
+    "oracle": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "anchor": "NullConeAudit"
+    },
+    "negative_control": "cycle_variance_bound_and_sign_obstruction and C8a Tr(exp(-s)) < oo iff dim H_D < oo",
+    "premises": null,
+    "scope": "Mathematical dependency C7b -> C8.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_diamond_to_ads_wormhole",
+    "from": "obl_diamond_finite_dim",
+    "to": "obl_ads_disjoint_and_wormhole",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Disjoint union AdS sqcup D in (5.44) and single-boundary pairing in (5.71)",
+    "output_contract": "Independent Z_beta < oo proof (enabling Q_0 in M_partial) and path-integral derivation of (5.71)",
+    "oracle": {
+      "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+      "anchor": "NullConeAudit"
+    },
+    "negative_control": "disjoint_product_l1_sum_factorizes, gram_orthogonal_residual_iff_in_span, and C^2xC^2 sample control",
+    "premises": null,
+    "scope": "Mathematical dependencies C8 -> C9 -> C10 and C12b -> C12.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_obl_hadamard",
+    "from": "paper_dissection",
+    "to": "obl_hadamard_counterterms",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "App. D.2 p. 71 local subtraction for (6.14) and tangent modes in (6.6)-(6.12)",
+    "output_contract": "Full graviton tensor or reduced-phase-space prescription with finite terms satisfying Ward/Bianchi",
+    "oracle": null,
+    "negative_control": "Generic spacetime filter matrices illustrate kernel preservation only. They do not test gravitational conservation.",
+    "premises": null,
+    "scope": "Semiclassical backreaction obligation in Section 6.2 (C13).",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_diamond_to_e3",
+    "from": "obl_diamond_finite_dim",
+    "to": "obl_appendix_e3_axiom5",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Imported dim H_D < oo in (E.17)",
+    "output_contract": "Lorentzian Axiom 5 on causal-diamond sector in Appendix E.3",
+    "oracle": null,
+    "negative_control": "Unclosed upstream import from (5.39c) into (E.17)",
+    "premises": null,
+    "scope": "Mathematical dependency C8 -> C14.",
+    "added_since_baseline": false
+  },
+  {
+    "type": "edge",
+    "id": "edge_ads_to_e3",
+    "from": "obl_ads_disjoint_and_wormhole",
+    "to": "obl_appendix_e3_axiom5",
+    "kind": "open_obligation",
+    "owner": null,
+    "input_contract": "Imported Z_beta < oo in (E.18) and trace closure (E.15a)",
+    "output_contract": "Lorentzian Axiom 5 on AdS sector and single-boundary closure in Appendix E.3",
+    "oracle": null,
+    "negative_control": "Unclosed upstream imports from (5.45) and Section 5.4 into (E.15a)-(E.18)",
+    "premises": null,
+    "scope": "Mathematical dependencies C9, C12 -> C14.",
+    "added_since_baseline": false
+  }
+]

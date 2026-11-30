@@ -1,0 +1,3538 @@
+schema_version: 0.1.0
+kind: reference_ledger
+mode: captured
+document_id: chandrasekaran_null_cone_20261123
+source_pdf_sha256: d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af
+references:
+- id: ref_001
+  printed_label: '[1]'
+  number: 1
+  as_printed: '[1] M.H. Goroff and A. Sagnotti, The ultraviolet behavior of Einstein
+    gravity, Nucl. Phys. B 266 (1986) 709.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1986'
+      value: 1986
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0001
+  - cit_0084
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_001
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_002
+  printed_label: '[2]'
+  number: 2
+  as_printed: '[2] J. Scherk and J.H. Schwarz, Dual models for non-hadrons, Nucl.
+    Phys. B 81 (1974) 118.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0002
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_002
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_003
+  printed_label: '[3]'
+  number: 3
+  as_printed: '[3] A. Ashtekar, New Variables for Classical and Quantum Gravity, Phys.
+    Rev. Lett. 57 (1986) 2244.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1986'
+      value: 1986
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0003
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_003
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_004
+  printed_label: '[4]'
+  number: 4
+  as_printed: '[4] J.F. Barbero, Real Ashtekar Variables for Lorentzian Signature
+    Space-times, Phys. Rev. D 51 (1995) 5507 [gr-qc/9410014].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9410014
+      value: gr-qc/9410014
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0003
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_004
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_005
+  printed_label: '[5]'
+  number: 5
+  as_printed: '[5] A. Ashtekar, J. Lewandowski, D. Marolf, J. Mourao and T. Thiemann,
+    Quantization of diffeomorphism invariant theories of connections with local degrees
+    of freedom, J. Math. Phys. 36 (1995) 6456 [gr-qc/9504018].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9504018
+      value: gr-qc/9504018
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0004
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_005
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_006
+  printed_label: '[6]'
+  number: 6
+  as_printed: '[6] T. Thiemann and K. Giesel, Hamiltonian Theory: Dynamics, 2023.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0005
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_006
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_007
+  printed_label: '[7]'
+  number: 7
+  as_printed: '[7] J.M. Maldacena, The large N limit of superconformal field theories
+    and supergravity, Adv. Theor. Math. Phys. 2 (1998) 231 [hep-th/9711200].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1998'
+      value: 1998
+      state: source_stated
+    arxiv:
+      source_value: hep-th/9711200
+      value: hep-th/9711200
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0006
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_007
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_008
+  printed_label: '[8]'
+  number: 8
+  as_printed: '[8] S. Ryu and T. Takayanagi, Holographic derivation of entanglement
+    entropy from AdS/CFT, Phys. Rev. Lett. 96 (2006) 181602 [hep-th/0603001].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2006'
+      value: 2006
+      state: source_stated
+    arxiv:
+      source_value: hep-th/0603001
+      value: hep-th/0603001
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0007
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_008
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_009
+  printed_label: '[9]'
+  number: 9
+  as_printed: '[9] A. Almheiri, X. Dong and D. Harlow, Bulk locality and quantum error
+    correction in AdS/CFT, JHEP 04 (2015) 163 [1411.7041].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2015'
+      value: 2015
+      state: source_stated
+    arxiv:
+      source_value: '1411.7041'
+      value: '1411.7041'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0008
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_009
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_010
+  printed_label: '[10]'
+  number: 10
+  as_printed: '[10] D. Harlow, The Ryu-Takayanagi formula from quantum error correction,
+    Commun. Math. Phys. 354 (2017) 865 [1607.03901].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2017'
+      value: 2017
+      state: source_stated
+    arxiv:
+      source_value: '1607.03901'
+      value: '1607.03901'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0008
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_010
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_011
+  printed_label: '[11]'
+  number: 11
+  as_printed: '[11] G. Penington and E. Witten, Algebras and states in JT gravity,
+    2301.07257.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2301.07257'
+      value: '2301.07257'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0009
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_011
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_012
+  printed_label: '[12]'
+  number: 12
+  as_printed: '[12] W. Donnelly and L. Freidel, Local subsystems in gauge theory and
+    gravity, JHEP 09 (2016) 102 [1601.04744].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1601.04744'
+      value: '1601.04744'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0010
+  - cit_0011
+  - cit_0031
+  - cit_0049
+  - cit_0058
+  - cit_0071
+  - cit_0083
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_012
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_013
+  printed_label: '[13]'
+  number: 13
+  as_printed: '[13] A.J. Speranza, Local phase space and edge modes for diffeomorphism-invariant
+    theories, JHEP 02 (2018) 021 [1706.05061].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1706.05061'
+      value: '1706.05061'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0010
+  - cit_0056
+  - cit_0058
+  - cit_0108
+  - cit_0123
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_013
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_014
+  printed_label: '[14]'
+  number: 14
+  as_printed: '[14] L. Freidel, M. Geiller and D. Pranzetti, Edge modes of gravity.
+    Part II. Corner metric and Lorentz charges, JHEP 11 (2020) 027 [2007.03563].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '2007.03563'
+      value: '2007.03563'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0022
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_014
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_015
+  printed_label: '[15]'
+  number: 15
+  as_printed: '[15] T. Regge and C. Teitelboim, Role of surface integrals in the Hamiltonian
+    formulation of general relativity, Ann. Phys. 88 (1974) 286.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0012
+  - cit_0059
+  - cit_0060
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_015
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_016
+  printed_label: '[16]'
+  number: 16
+  as_printed: '[16] V. Iyer and R.M. Wald, Some properties of Noether charge and a
+    proposal for dynamical black hole entropy, Phys. Rev. D 50 (1994) 846 [gr-qc/9403028].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9403028
+      value: gr-qc/9403028
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0012
+  - cit_0063
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_016
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_017
+  printed_label: '[17]'
+  number: 17
+  as_printed: '[17] D. Marolf, Unitarity and holography in gravitational physics,
+    0808.2842.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '0808.2842'
+      value: '0808.2842'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0013
+  - cit_0091
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_017
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_018
+  printed_label: '[18]'
+  number: 18
+  as_printed: '[18] V. Chandrasekaran, G. Penington and E. Witten, Large N algebras
+    and generalized entropy, JHEP 04 (2023) 009 [2209.10454].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2209.10454'
+      value: '2209.10454'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0014
+  - cit_0094
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_018
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_019
+  printed_label: '[19]'
+  number: 19
+  as_printed: '[19] V. Chandrasekaran, R. Longo, G. Penington and E. Witten, An algebra
+    of observables for de Sitter space, JHEP 02 (2023) 082 [2206.10780].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2206.10780'
+      value: '2206.10780'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0014
+  - cit_0094
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_019
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_020
+  printed_label: '[20]'
+  number: 20
+  as_printed: '[20] V. Chandrasekaran and É.É. Flanagan, Subregion algebras in classical
+    and quantum gravity, 2601.07915.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2601.07915'
+      value: '2601.07915'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0015
+  - cit_0071
+  - cit_0094
+  - cit_0108
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_020
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_021
+  printed_label: '[21]'
+  number: 21
+  as_printed: '[21] Y. Choquet-Bruhat, P.T. Chruściel and J.M. Martín-García, The
+    Cauchy problem on a characteristic cone for the Einstein equations in arbitrary
+    dimensions, Ann. Henri Poincaré 12 (2011) 419 [1006.4467].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2011'
+      value: 2011
+      state: source_stated
+    arxiv:
+      source_value: '1006.4467'
+      value: '1006.4467'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0016
+  - cit_0030
+  - cit_0037
+  - cit_0044
+  - cit_0047
+  - cit_0050
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_021
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_022
+  printed_label: '[22]'
+  number: 22
+  as_printed: '[22] P.T. Chruściel, The existence theorem for the general relativistic
+    Cauchy problem on the light-cone, 1209.1971.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1971'
+      value: 1971
+      state: source_stated
+    arxiv:
+      source_value: '1209.1971'
+      value: '1209.1971'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0016
+  - cit_0047
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_022
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_023
+  printed_label: '[23]'
+  number: 23
+  as_printed: '[23] M.P. Reisenberger, The Poisson bracket on free null initial data
+    for gravity, Phys. Rev. Lett. 101 (2008) 211101 [0712.2541].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2008'
+      value: 2008
+      state: source_stated
+    arxiv:
+      source_value: '0712.2541'
+      value: '0712.2541'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0055
+  - cit_0115
+  - cit_0120
+  - cit_0121
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_023
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_024
+  printed_label: '[24]'
+  number: 24
+  as_printed: '[24] M.P. Reisenberger, The symplectic 2-form for gravity in terms
+    of free null initial data, Class. Quantum Grav. 30 (2013) 155022 [1211.3880].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1211.3880'
+      value: '1211.3880'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0036
+  - cit_0043
+  - cit_0045
+  - cit_0046
+  - cit_0115
+  - cit_0132
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_024
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_025
+  printed_label: '[25]'
+  number: 25
+  as_printed: '[25] V. Chandrasekaran and É.É. Flanagan, Horizon phase spaces in general
+    relativity, 2309.03871.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2309.03871'
+      value: '2309.03871'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0017
+  - cit_0039
+  - cit_0045
+  - cit_0049
+  - cit_0055
+  - cit_0070
+  - cit_0114
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_025
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_026
+  printed_label: '[26]'
+  number: 26
+  as_printed: '[26] D. Harlow and D. Jafferis, The Factorization Problem in Jackiw-Teitelboim
+    Gravity, JHEP 02 (2020) 177 [1804.01081].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1804.01081'
+      value: '1804.01081'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0018
+  - cit_0035
+  - cit_0102
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_026
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_027
+  printed_label: '[27]'
+  number: 27
+  as_printed: '[27] R. Andrade e Silva and T. Jacobson, Causal diamonds in (2+1)-dimensional
+    quantum gravity, Phys. Rev. D 107 (2023) 024033 [2203.10084].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2203.10084'
+      value: '2203.10084'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0019
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_027
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_028
+  printed_label: '[28]'
+  number: 28
+  as_printed: '[28] S. Collier, L. Eberhardt and M. Zhang, Solving 3d gravity with
+    Virasoro TQFT, SciPost Phys. 15 (2023) 151 [2304.13650].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2304.13650'
+      value: '2304.13650'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0020
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_028
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_029
+  printed_label: '[29]'
+  number: 29
+  as_printed: '[29] T. Hartman, Conformal Turaev-Viro Theory, 2507.11652.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2507.11652'
+      value: '2507.11652'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0021
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_029
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_030
+  printed_label: '[30]'
+  number: 30
+  as_printed: '[30] J.F. Plebański, On the separation of Einsteinian substructures,
+    J. Math. Phys. 18 (1977) 2511.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1977'
+      value: 1977
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0027
+  - cit_0040
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_030
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_031
+  printed_label: '[31]'
+  number: 31
+  as_printed: '[31] R. Haag and D. Kastler, An algebraic approach to quantum field
+    theory, J. Math. Phys. 5 (1964) 848.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1964'
+      value: 1964
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0023
+  - cit_0072
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_031
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_032
+  printed_label: '[32]'
+  number: 32
+  as_printed: '[32] R. Haag, Local Quantum Physics: Fields, Particles, Algebras, Springer,
+    Berlin, Heidelberg, 2 ed. (1996), 10.1007/978-3-642-61458-3.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1996'
+      value: 1996
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/978-3-642-61458-3
+      value: 10.1007/978-3-642-61458-3
+      state: source_stated
+  citation_ids:
+  - cit_0023
+  - cit_0072
+  - cit_0079
+  - cit_0125
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_032
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_033
+  printed_label: '[33]'
+  number: 33
+  as_printed: '[33] R.M. Wald, Quantum Field Theory in Curved Spacetime and Black
+    Hole Thermodynamics, University of Chicago Press, Chicago (1994).'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0024
+  - cit_0133
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_033
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_034
+  printed_label: '[34]'
+  number: 34
+  as_printed: '[34] A. Sen, Logarithmic Corrections to Schwarzschild and Other Non-extremal
+    Black Hole Entropy in Different Dimensions, JHEP 04 (2013) 156 [1205.0971].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1205.0971'
+      value: '1205.0971'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0025
+  - cit_0095
+  - cit_0099
+  - cit_0100
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_034
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_035
+  printed_label: '[35]'
+  number: 35
+  as_printed: '[35] J. McNamara and Z. Wang, Wormholes as red herrings: reflection
+    positivity and the reconstruction of unitary quantum field theories, 2607.01322.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2607.01322'
+      value: '2607.01322'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0026
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_035
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_036
+  printed_label: '[36]'
+  number: 36
+  as_printed: '[36] E. Colafranceschi, X. Dong, D. Marolf and Z. Wang, Algebras and
+    hilbert spaces from gravitational path integrals: Understanding Ryu-Takayanagi/HRT
+    as entropy without AdS/CFT, JHEP 10 (2024) 063 [2310.02189].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2310.02189'
+      value: '2310.02189'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0028
+  - cit_0136
+  - cit_0137
+  - cit_0139
+  - cit_0140
+  - cit_0141
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_036
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_037
+  printed_label: '[37]'
+  number: 37
+  as_printed: '[37] B.S. DeWitt, Quantum Theory of Gravity. I. The Canonical Theory,
+    Phys. Rev. 160 (1967) 1113.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1967'
+      value: 1967
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0029
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_037
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_038
+  printed_label: '[38]'
+  number: 38
+  as_printed: '[38] W. Donnelly and S.B. Giddings, Diffeomorphism-invariant observables
+    and their nonlocal algebra, Phys. Rev. D 93 (2016) 024030 [1507.07921].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1507.07921'
+      value: '1507.07921'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0031
+  - cit_0068
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_038
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_039
+  printed_label: '[39]'
+  number: 39
+  as_printed: '[39] L.V. Iliesiu, S.S. Pufu, H. Verlinde and Y. Wang, An exact quantization
+    of Jackiw-Teitelboim gravity, JHEP 11 (2019) 091 [1905.02726].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2019'
+      value: 2019
+      state: source_stated
+    arxiv:
+      source_value: '1905.02726'
+      value: '1905.02726'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0032
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_039
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_040
+  printed_label: '[40]'
+  number: 40
+  as_printed: '[40] D. Bak, C. Kim and S.-H. Yi, Quantization of Jackiw-Teitelboim
+    gravity with a massless scalar, JHEP 05 (2023) 045 [2303.05057].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2023'
+      value: 2023
+      state: source_stated
+    arxiv:
+      source_value: '2303.05057'
+      value: '2303.05057'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0033
+  - cit_0034
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_040
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_041
+  printed_label: '[41]'
+  number: 41
+  as_printed: '[41] R. Penrose, Techniques of Differential Topology in Relativity,
+    Society for Industrial and Applied Mathematics, Philadelphia (1972), 10.1137/1.9781611970609.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1972'
+      value: 1972
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1137/1.9781611970609
+      value: 10.1137/1.9781611970609
+      state: source_stated
+  citation_ids:
+  - cit_0038
+  - cit_0051
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_041
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_042
+  printed_label: '[42]'
+  number: 42
+  as_printed: '[42] D. Harlow and J.-q. Wu, Covariant phase space with boundaries,
+    JHEP 10 (2020) 146 [1906.08616].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1906.08616'
+      value: '1906.08616'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0039
+  - cit_0059
+  - cit_0061
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_042
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_043
+  printed_label: '[43]'
+  number: 43
+  as_printed: '[43] I. Jubb, J. Samuel, R.D. Sorkin and S. Surya, Boundary and Corner
+    Terms in the Action for General Relativity, 1612.00149.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '1612.00149'
+      value: '1612.00149'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0041
+  - cit_0111
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_043
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_044
+  printed_label: '[44]'
+  number: 44
+  as_printed: '[44] L. Lehner, R.C. Myers, E. Poisson and R.D. Sorkin, Gravitational
+    action with null boundaries, Phys. Rev. D 94 (2016) 084046 [1609.00207].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2016'
+      value: 2016
+      state: source_stated
+    arxiv:
+      source_value: '1609.00207'
+      value: '1609.00207'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0042
+  - cit_0111
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_044
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_045
+  printed_label: '[45]'
+  number: 45
+  as_printed: '[45] A.D. Rendall, Reduction of the characteristic initial value problem
+    to the Cauchy problem and its applications to the Einstein equations, Proc. R.
+    Soc. Lond. A 427 (1990) 221.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1990'
+      value: 1990
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0044
+  - cit_0047
+  - cit_0066
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_045
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_046
+  printed_label: '[46]'
+  number: 46
+  as_printed: '[46] A.S. Cattaneo, P. Mnev and N. Reshetikhin, Classical BV Theories
+    on Manifolds with Boundary, Commun. Math. Phys. 332 (2014) 535 [1201.0290].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2014'
+      value: 2014
+      state: source_stated
+    arxiv:
+      source_value: '1201.0290'
+      value: '1201.0290'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0048
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_046
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_047
+  printed_label: '[47]'
+  number: 47
+  as_printed: '[47] Y. Choquet-Bruhat and R. Geroch, Global aspects of the Cauchy
+    problem in general relativity, Commun. Math. Phys. 14 (1969) 329.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1969'
+      value: 1969
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0050
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_047
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_048
+  printed_label: '[48]'
+  number: 48
+  as_printed: '[48] M.P. Reisenberger, The symplectic 2-form and Poisson bracket of
+    null canonical gravity, 2007.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2007'
+      value: 2007
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0052
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_048
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_049
+  printed_label: '[49]'
+  number: 49
+  as_printed: '[49] A. Fuchs and M.P. Reisenberger, Integrable structures and the
+    quantization of free null initial data for gravity, 1704.06992.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '1704.06992'
+      value: '1704.06992'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0053
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_049
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_050
+  printed_label: '[50]'
+  number: 50
+  as_printed: '[50] E. De Paoli and S. Speziale, A gauge-invariant symplectic potential
+    for tetrad general relativity, JHEP 07 (2018) 040 [1804.09685].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1804.09685'
+      value: '1804.09685'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0054
+  - cit_0063
+  - cit_0112
+  - cit_0113
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_050
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_051
+  printed_label: '[51]'
+  number: 51
+  as_printed: '[51] S. Carlip and C. Teitelboim, The Off-Shell Black Hole, Class.
+    Quant. Grav. 12 (1995) 1699 [gr-qc/9312002].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9312002
+      value: gr-qc/9312002
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0057
+  - cit_0116
+  - cit_0135
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_051
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_052
+  printed_label: '[52]'
+  number: 52
+  as_printed: '[52] L. Freidel, R. Oliveri, D. Pranzetti and S. Speziale, Extended
+    corner symmetry, charge bracket and Einstein’s equations, JHEP 09 (2021) 083 [2104.12881].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2021'
+      value: 2021
+      state: source_stated
+    arxiv:
+      source_value: '2104.12881'
+      value: '2104.12881'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0062
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_052
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_053
+  printed_label: '[53]'
+  number: 53
+  as_printed: '[53] F. Hopfmüller and L. Freidel, Null conservation laws for gravity,
+    Phys. Rev. D 97 (2018) 124029 [1802.06135].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2018'
+      value: 2018
+      state: source_stated
+    arxiv:
+      source_value: '1802.06135'
+      value: '1802.06135'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0064
+  - cit_0117
+  - cit_0118
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_053
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_054
+  printed_label: '[54]'
+  number: 54
+  as_printed: '[54] S.A. Hayward, General Laws of Black-Hole Dynamics, Phys. Rev.
+    D 49 (1994) 6467 [gr-qc/9303006].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1994'
+      value: 1994
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9303006
+      value: gr-qc/9303006
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0065
+  - cit_0092
+  - cit_0122
+  - cit_0134
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_054
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_055
+  printed_label: '[55]'
+  number: 55
+  as_printed: '[55] S. Carrozza, S. Eccles and P.A. Höhn, Edge modes as dynamical
+    frames: charges from post-selection in generally covariant theories, SciPost Phys.
+    17 (2024) 048 [2205.00913].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2205.00913'
+      value: '2205.00913'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0067
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_055
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_056
+  printed_label: '[56]'
+  number: 56
+  as_printed: '[56] A. Zenginoğlu and C.R. Galley, Caustic echoes from a Schwarzschild
+    black hole, Phys. Rev. D 86 (2012) 064030 [1206.1109].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2012'
+      value: 2012
+      state: source_stated
+    arxiv:
+      source_value: '1206.1109'
+      value: '1206.1109'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0069
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_056
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_057
+  printed_label: '[57]'
+  number: 57
+  as_printed: '[57] D. Buchholz and K. Fredenhagen, A C*-algebraic approach to interacting
+    quantum field theories, Commun. Math. Phys. 377 (2020) 947 [1902.06062].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '1902.06062'
+      value: '1902.06062'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0072
+  - cit_0074
+  - cit_0077
+  - cit_0124
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_057
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_058
+  printed_label: '[58]'
+  number: 58
+  as_printed: '[58] S. Hollands and R.M. Wald, Conservation of the stress tensor in
+    perturbative interacting quantum field theory in curved spacetimes, Rev. Math.
+    Phys. 17 (2005) 227 [gr-qc/0404074].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2005'
+      value: 2005
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/0404074
+      value: gr-qc/0404074
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0073
+  - cit_0075
+  - cit_0082
+  - cit_0127
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_058
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_059
+  printed_label: '[59]'
+  number: 59
+  as_printed: '[59] M. Dütsch and K. Fredenhagen, Algebraic Quantum Field Theory,
+    Perturbation Theory, and the Loop Expansion, Commun. Math. Phys. 219 (2001) 5
+    [hep-th/0001129].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2001'
+      value: 2001
+      state: source_stated
+    arxiv:
+      source_value: hep-th/0001129
+      value: hep-th/0001129
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0076
+  - cit_0124
+  - cit_0127
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_059
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_060
+  printed_label: '[60]'
+  number: 60
+  as_printed: '[60] R.V. Kadison and I.M. Singer, Extensions of pure states, American
+    Journal of Mathematics 81 (1959) 383.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1959'
+      value: 1959
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0078
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_060
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_061
+  printed_label: '[61]'
+  number: 61
+  as_printed: '[61] J.E. Moyal, Quantum mechanics as a statistical theory, Proc. Cambridge
+    Philos. Soc. 45 (1949) 99.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1949'
+      value: 1949
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0080
+  - cit_0087
+  - cit_0107
+  - cit_0126
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_061
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_062
+  printed_label: '[62]'
+  number: 62
+  as_printed: '[62] T. Kato, Perturbation Theory for Linear Operators, Classics in
+    Mathematics, Springer, Berlin, Heidelberg, 2 ed. (1995), 10.1007/978-3-642-66282-9.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/978-3-642-66282-9
+      value: 10.1007/978-3-642-66282-9
+      state: source_stated
+  citation_ids:
+  - cit_0081
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_062
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_063
+  printed_label: '[63]'
+  number: 63
+  as_printed: '[63] S. Hollands and R.M. Wald, Local Wick Polynomials and Time Ordered
+    Products of Quantum Fields in Curved Spacetime, Commun. Math. Phys. 223 (2001)
+    289 [gr-qc/0103074].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2001'
+      value: 2001
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/0103074
+      value: gr-qc/0103074
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0082
+  - cit_0133
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_063
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_064
+  printed_label: '[64]'
+  number: 64
+  as_printed: '[64] L. Ciambelli and M.S. Klinger, Quantization of Gravity on Null
+    Hypersurfaces, 2607.07785.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: null
+      value: null
+      state: not_supplied
+    arxiv:
+      source_value: '2607.07785'
+      value: '2607.07785'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0083
+  - cit_0090
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_064
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_065
+  printed_label: '[65]'
+  number: 65
+  as_printed: '[65] G. D’Appollonio, P. Di Vecchia, R. Russo and G. Veneziano, High-energy
+    string-brane scattering: leading eikonal and beyond, JHEP 11 (2010) 100 [1008.4773].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2010'
+      value: 2010
+      state: source_stated
+    arxiv:
+      source_value: '1008.4773'
+      value: '1008.4773'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0086
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_065
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_066
+  printed_label: '[66]'
+  number: 66
+  as_printed: '[66] R. Bousso, A Covariant Entropy Conjecture, JHEP 07 (1999) 004
+    [hep-th/9905177].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1999'
+      value: 1999
+      state: source_stated
+    arxiv:
+      source_value: hep-th/9905177
+      value: hep-th/9905177
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0085
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_066
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_067
+  printed_label: '[67]'
+  number: 67
+  as_printed: '[67] L. Ciambelli, L. Freidel and R.G. Leigh, Null Raychaudhuri: canonical
+    structure and the dressing time, JHEP 01 (2024) 166 [2309.03932].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2309.03932'
+      value: '2309.03932'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0088
+  - cit_0119
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_067
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_068
+  printed_label: '[68]'
+  number: 68
+  as_printed: '[68] L. Ciambelli, L. Freidel and R.G. Leigh, Quantum null geometry
+    and gravity, JHEP 12 (2024) 028 [2407.11132].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2024'
+      value: 2024
+      state: source_stated
+    arxiv:
+      source_value: '2407.11132'
+      value: '2407.11132'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0089
+  - cit_0119
+  - cit_0132
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_068
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_069
+  printed_label: '[69]'
+  number: 69
+  as_printed: '[69] J.D. Bekenstein, Black holes and entropy, Phys. Rev. D 7 (1973)
+    2333.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1973'
+      value: 1973
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0093
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_069
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_070
+  printed_label: '[70]'
+  number: 70
+  as_printed: '[70] S.W. Hawking, Particle creation by black holes, Commun. Math.
+    Phys. 43 (1975) 199.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1975'
+      value: 1975
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0093
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_070
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_071
+  printed_label: '[71]'
+  number: 71
+  as_printed: '[71] F. Bastianelli, R. Bonezzi and M. Melis, Gauge-invariant coefficients
+    in perturbative quantum gravity, Eur. Phys. J. C 82 (2022) 1139 [2206.13287].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2022'
+      value: 2022
+      state: source_stated
+    arxiv:
+      source_value: '2206.13287'
+      value: '2206.13287'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0096
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_071
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_072
+  printed_label: '[72]'
+  number: 72
+  as_printed: '[72] S. Colin-Ellerin, X. Dong, D. Marolf, M. Rangamani and Z. Wang,
+    Real-time gravitational replicas: Formalism and a variational principle, JHEP
+    05 (2021) 117 [2012.00828].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2021'
+      value: 2021
+      state: source_stated
+    arxiv:
+      source_value: '2012.00828'
+      value: '2012.00828'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0097
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_072
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_073
+  printed_label: '[73]'
+  number: 73
+  as_printed: '[73] D.V. Fursaev, A. Patrushev and S.N. Solodukhin, Distributional
+    geometry of squashed cones, Phys. Rev. D 88 (2013) 044054 [1306.4000].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1306.4000'
+      value: '1306.4000'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0098
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_073
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_074
+  printed_label: '[74]'
+  number: 74
+  as_printed: '[74] D. Marolf and H. Maxfield, Transcending the ensemble: baby universes,
+    spacetime wormholes, and the order and disorder of black hole information, JHEP
+    08 (2020) 044 [2002.08950].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2020'
+      value: 2020
+      state: source_stated
+    arxiv:
+      source_value: '2002.08950'
+      value: '2002.08950'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0101
+  - cit_0102
+  - cit_0103
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_074
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_075
+  printed_label: '[75]'
+  number: 75
+  as_printed: '[75] J. Maldacena and L. Susskind, Cool horizons for entangled black
+    holes, Fortschr. Phys. 61 (2013) 781 [1306.0533].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2013'
+      value: 2013
+      state: source_stated
+    arxiv:
+      source_value: '1306.0533'
+      value: '1306.0533'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0104
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_075
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_076
+  printed_label: '[76]'
+  number: 76
+  as_printed: '[76] J.B. Hartle and S.W. Hawking, Path-integral derivation of black-hole
+    radiance, Phys. Rev. D 13 (1976) 2188.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1976'
+      value: 1976
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0105
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_076
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_077
+  printed_label: '[77]'
+  number: 77
+  as_printed: '[77] J. Louko and B.F. Whiting, Hamiltonian thermodynamics of the Schwarzschild
+    black hole, Phys. Rev. D 51 (1995) 5583 [gr-qc/9411017].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1995'
+      value: 1995
+      state: source_stated
+    arxiv:
+      source_value: gr-qc/9411017
+      value: gr-qc/9411017
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0105
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_077
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_078
+  printed_label: '[78]'
+  number: 78
+  as_printed: '[78] V. Moncrief, Gravitational perturbations of spherically symmetric
+    systems. i. the exterior problem, Annals Phys. 88 (1974) 323.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1974'
+      value: 1974
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0106
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_078
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_079
+  printed_label: '[79]'
+  number: 79
+  as_printed: '[79] E. Calzetta and B.L. Hu, Closed-time-path functional formalism
+    in curved spacetime: Application to cosmological back-reaction problems, Phys.
+    Rev. D 35 (1987) 495.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1987'
+      value: 1987
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0109
+  - cit_0131
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_079
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_080
+  printed_label: '[80]'
+  number: 80
+  as_printed: '[80] B.S. DeWitt, Quantum Theory of Gravity. II. The Manifestly Covariant
+    Theory, Phys. Rev. 162 (1967) 1195.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1967'
+      value: 1967
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0110
+  - cit_0129
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_080
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_081
+  printed_label: '[81]'
+  number: 81
+  as_printed: '[81] S. Alexandrov and S. Speziale, First order gravity on the light
+    front, Phys. Rev. D 91 (2015) 064043 [1412.6057].'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2015'
+      value: 2015
+      state: source_stated
+    arxiv:
+      source_value: '1412.6057'
+      value: '1412.6057'
+      state: source_stated
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0120
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_081
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_082
+  printed_label: '[82]'
+  number: 82
+  as_printed: '[82] J. Behrndt, S. Hassi, H. de Snoo and R. Wietsma, Monotone convergence
+    theorems for semi-bounded operators and forms with applications, Proc. Roy. Soc.
+    Edinburgh Sect. A 140 (2010) 927.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '2010'
+      value: 2010
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0128
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_082
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_083
+  printed_label: '[83]'
+  number: 83
+  as_printed: '[83] P. Senjanović, Path integral quantization of field theories with
+    second-class constraints, Ann. Phys. 100 (1976) 227.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1976'
+      value: 1976
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: null
+      value: null
+      state: not_supplied
+  citation_ids:
+  - cit_0130
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_083
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+- id: ref_084
+  printed_label: '[84]'
+  number: 84
+  as_printed: '[84] M. Takesaki, Tomita’s Theory of Modular Hilbert Algebras and its
+    Applications, vol. 128 of Lecture Notes in Mathematics, Springer, Berlin, Heidelberg
+    (1970), 10.1007/BFb0065832.'
+  source_fragments: []
+  metadata_extraction_state: complete
+  metadata:
+    year:
+      source_value: '1970'
+      value: 1970
+      state: source_stated
+    arxiv:
+      source_value: null
+      value: null
+      state: not_supplied
+    doi:
+      source_value: 10.1007/BFb0065832
+      value: 10.1007/BFb0065832
+      state: source_stated
+  citation_ids:
+  - cit_0138
+  metadata_review:
+    recorded_status: extracted_from_bibliography
+    note: Extracted verbatim from pp. 80-83 of pinned 3_paper.pdf.
+    source_record: 3_paper.pdf#ref_084
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+citation_occurrences:
+- id: cit_0001
+  printed_text: '[1]'
+  target_numbers:
+  - 1
+  source_unit_id: page_002_line_088
+  page_number: 2
+- id: cit_0002
+  printed_text: '[2]'
+  target_numbers:
+  - 2
+  source_unit_id: page_002_line_090
+  page_number: 2
+- id: cit_0003
+  printed_text: '[3,4]'
+  target_numbers:
+  - 3
+  - 4
+  source_unit_id: page_003_line_002
+  page_number: 3
+- id: cit_0004
+  printed_text: '[5]'
+  target_numbers:
+  - 5
+  source_unit_id: page_003_line_003
+  page_number: 3
+- id: cit_0005
+  printed_text: '[6]'
+  target_numbers:
+  - 6
+  source_unit_id: page_003_line_006
+  page_number: 3
+- id: cit_0006
+  printed_text: '[7]'
+  target_numbers:
+  - 7
+  source_unit_id: page_003_line_009
+  page_number: 3
+- id: cit_0007
+  printed_text: '[8]'
+  target_numbers:
+  - 8
+  source_unit_id: page_003_line_011
+  page_number: 3
+- id: cit_0008
+  printed_text: '[9,10]'
+  target_numbers:
+  - 9
+  - 10
+  source_unit_id: page_003_line_012
+  page_number: 3
+- id: cit_0009
+  printed_text: '[11]'
+  target_numbers:
+  - 11
+  source_unit_id: page_003_line_015
+  page_number: 3
+- id: cit_0010
+  printed_text: '[12,13]'
+  target_numbers:
+  - 12
+  - 13
+  source_unit_id: page_003_line_021
+  page_number: 3
+- id: cit_0011
+  printed_text: '[12]'
+  target_numbers:
+  - 12
+  source_unit_id: page_003_line_025
+  page_number: 3
+- id: cit_0012
+  printed_text: '[15,16]'
+  target_numbers:
+  - 15
+  - 16
+  source_unit_id: page_003_line_026
+  page_number: 3
+- id: cit_0013
+  printed_text: '[17]'
+  target_numbers:
+  - 17
+  source_unit_id: page_003_line_029
+  page_number: 3
+- id: cit_0014
+  printed_text: '[18,19]'
+  target_numbers:
+  - 18
+  - 19
+  source_unit_id: page_003_line_031
+  page_number: 3
+- id: cit_0015
+  printed_text: '[20]'
+  target_numbers:
+  - 20
+  source_unit_id: page_003_line_033
+  page_number: 3
+- id: cit_0016
+  printed_text: '[21, 22]'
+  target_numbers:
+  - 21
+  - 22
+  source_unit_id: page_003_line_036
+  page_number: 3
+- id: cit_0017
+  printed_text: '[23–25]'
+  target_numbers:
+  - 23
+  - 24
+  - 25
+  source_unit_id: page_003_line_037
+  page_number: 3
+- id: cit_0018
+  printed_text: '[26]'
+  target_numbers:
+  - 26
+  source_unit_id: page_003_line_043
+  page_number: 3
+- id: cit_0019
+  printed_text: '[27]'
+  target_numbers:
+  - 27
+  source_unit_id: page_003_line_044
+  page_number: 3
+- id: cit_0020
+  printed_text: '[28]'
+  target_numbers:
+  - 28
+  source_unit_id: page_003_line_046
+  page_number: 3
+- id: cit_0021
+  printed_text: '[29]'
+  target_numbers:
+  - 29
+  source_unit_id: page_003_line_047
+  page_number: 3
+- id: cit_0022
+  printed_text: '[14]'
+  target_numbers:
+  - 14
+  source_unit_id: page_003_line_053
+  page_number: 3
+- id: cit_0023
+  printed_text: '[31,32]'
+  target_numbers:
+  - 31
+  - 32
+  source_unit_id: page_004_line_011
+  page_number: 4
+- id: cit_0024
+  printed_text: '[33]'
+  target_numbers:
+  - 33
+  source_unit_id: page_004_line_012
+  page_number: 4
+- id: cit_0025
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_004_line_043
+  page_number: 4
+- id: cit_0026
+  printed_text: '[35]'
+  target_numbers:
+  - 35
+  source_unit_id: page_004_line_045
+  page_number: 4
+- id: cit_0027
+  printed_text: '[30]'
+  target_numbers:
+  - 30
+  source_unit_id: page_004_line_048
+  page_number: 4
+- id: cit_0028
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_005_line_003
+  page_number: 5
+- id: cit_0029
+  printed_text: '[37]'
+  target_numbers:
+  - 37
+  source_unit_id: page_005_line_021
+  page_number: 5
+- id: cit_0030
+  printed_text: '[21]'
+  target_numbers:
+  - 21
+  source_unit_id: page_005_line_026
+  page_number: 5
+- id: cit_0031
+  printed_text: '[12,38]'
+  target_numbers:
+  - 12
+  - 38
+  source_unit_id: page_006_line_013
+  page_number: 6
+- id: cit_0032
+  printed_text: '[39]'
+  target_numbers:
+  - 39
+  source_unit_id: page_006_line_017
+  page_number: 6
+- id: cit_0033
+  printed_text: '[40]'
+  target_numbers:
+  - 40
+  source_unit_id: page_006_line_062
+  page_number: 6
+- id: cit_0034
+  printed_text: '[40]'
+  target_numbers:
+  - 40
+  source_unit_id: page_008_line_002
+  page_number: 8
+- id: cit_0035
+  printed_text: '[26]'
+  target_numbers:
+  - 26
+  source_unit_id: page_009_line_073
+  page_number: 9
+- id: cit_0036
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_011_line_011
+  page_number: 11
+- id: cit_0037
+  printed_text: '[21]'
+  target_numbers:
+  - 21
+  source_unit_id: page_011_line_017
+  page_number: 11
+- id: cit_0038
+  printed_text: '[41]'
+  target_numbers:
+  - 41
+  source_unit_id: page_011_line_019
+  page_number: 11
+- id: cit_0039
+  printed_text: '[25,42]'
+  target_numbers:
+  - 25
+  - 42
+  source_unit_id: page_011_line_029
+  page_number: 11
+- id: cit_0040
+  printed_text: '[30]'
+  target_numbers:
+  - 30
+  source_unit_id: page_011_line_048
+  page_number: 11
+- id: cit_0041
+  printed_text: '[43]'
+  target_numbers:
+  - 43
+  source_unit_id: page_014_line_045
+  page_number: 14
+- id: cit_0042
+  printed_text: '[44]'
+  target_numbers:
+  - 44
+  source_unit_id: page_014_line_046
+  page_number: 14
+- id: cit_0043
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_014_line_070
+  page_number: 14
+- id: cit_0044
+  printed_text: '[21,45]'
+  target_numbers:
+  - 21
+  - 45
+  source_unit_id: page_015_line_004
+  page_number: 15
+- id: cit_0045
+  printed_text: '[24,25]'
+  target_numbers:
+  - 24
+  - 25
+  source_unit_id: page_015_line_053
+  page_number: 15
+- id: cit_0046
+  printed_text: '[24]'
+  target_numbers:
+  - 24
+  source_unit_id: page_016_line_066
+  page_number: 16
+- id: cit_0047
+  printed_text: '[21,22,45]'
+  target_numbers:
+  - 21
+  - 22
+  - 45
+  source_unit_id: page_017_line_003
+  page_number: 17
+- id: cit_0048
+  printed_text: '[46]'
+  target_numbers:
+  - 46
+  source_unit_id: page_017_line_017
+  page_number: 17
+- id: cit_0049
+  printed_text: '[12,25]'
+  target_numbers:
+  - 12
+  - 25
+  source_unit_id: page_017_line_032
+  page_number: 17
+- id: cit_0050
+  printed_text: '[21, 47]'
+  target_numbers:
+  - 21
+  - 47
+  source_unit_id: page_017_line_033
+  page_number: 17
+- id: cit_0051
+  printed_text: '[41]'
+  target_numbers:
+  - 41
+  source_unit_id: page_017_line_070
+  page_number: 17
+- id: cit_0052
+  printed_text: '[48]'
+  target_numbers:
+  - 48
+  source_unit_id: page_017_line_075
+  page_number: 17
+- id: cit_0053
+  printed_text: '[49]'
+  target_numbers:
+  - 49
+  source_unit_id: page_017_line_076
+  page_number: 17
+- id: cit_0054
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_018_line_053
+  page_number: 18
+- id: cit_0055
+  printed_text: '[23,25]'
+  target_numbers:
+  - 23
+  - 25
+  source_unit_id: page_019_line_010
+  page_number: 19
+- id: cit_0056
+  printed_text: '[13]'
+  target_numbers:
+  - 13
+  source_unit_id: page_019_line_027
+  page_number: 19
+- id: cit_0057
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_019_line_044
+  page_number: 19
+- id: cit_0058
+  printed_text: '[12,13]'
+  target_numbers:
+  - 12
+  - 13
+  source_unit_id: page_019_line_046
+  page_number: 19
+- id: cit_0059
+  printed_text: '[15, 42]'
+  target_numbers:
+  - 15
+  - 42
+  source_unit_id: page_020_line_004
+  page_number: 20
+- id: cit_0060
+  printed_text: '[15]'
+  target_numbers:
+  - 15
+  source_unit_id: page_020_line_067
+  page_number: 20
+- id: cit_0061
+  printed_text: '[42]'
+  target_numbers:
+  - 42
+  source_unit_id: page_020_line_068
+  page_number: 20
+- id: cit_0062
+  printed_text: '[52]'
+  target_numbers:
+  - 52
+  source_unit_id: page_020_line_089
+  page_number: 20
+- id: cit_0063
+  printed_text: '[16,50]'
+  target_numbers:
+  - 16
+  - 50
+  source_unit_id: page_020_line_089
+  page_number: 20
+- id: cit_0064
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_022_line_001
+  page_number: 22
+- id: cit_0065
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_022_line_001
+  page_number: 22
+- id: cit_0066
+  printed_text: '[21,22,45]'
+  target_numbers:
+  - 21
+  - 22
+  - 45
+  source_unit_id: page_022_line_035
+  page_number: 22
+- id: cit_0067
+  printed_text: '[55]'
+  target_numbers:
+  - 55
+  source_unit_id: page_022_line_038
+  page_number: 22
+- id: cit_0068
+  printed_text: '[38]'
+  target_numbers:
+  - 38
+  source_unit_id: page_022_line_039
+  page_number: 22
+- id: cit_0069
+  printed_text: '[56]'
+  target_numbers:
+  - 56
+  source_unit_id: page_023_line_005
+  page_number: 23
+- id: cit_0070
+  printed_text: '[25]'
+  target_numbers:
+  - 25
+  source_unit_id: page_024_line_002
+  page_number: 24
+- id: cit_0071
+  printed_text: '[12,20]'
+  target_numbers:
+  - 12
+  - 20
+  source_unit_id: page_024_line_024
+  page_number: 24
+- id: cit_0072
+  printed_text: '[31,32,57]'
+  target_numbers:
+  - 31
+  - 32
+  - 57
+  source_unit_id: page_024_line_048
+  page_number: 24
+- id: cit_0073
+  printed_text: '[58]'
+  target_numbers:
+  - 58
+  source_unit_id: page_025_line_024
+  page_number: 25
+- id: cit_0074
+  printed_text: '[57]'
+  target_numbers:
+  - 57
+  source_unit_id: page_025_line_036
+  page_number: 25
+- id: cit_0075
+  printed_text: '[58]'
+  target_numbers:
+  - 58
+  source_unit_id: page_025_line_049
+  page_number: 25
+- id: cit_0076
+  printed_text: '[59]'
+  target_numbers:
+  - 59
+  source_unit_id: page_026_line_002
+  page_number: 26
+- id: cit_0077
+  printed_text: '[57]'
+  target_numbers:
+  - 57
+  source_unit_id: page_026_line_006
+  page_number: 26
+- id: cit_0078
+  printed_text: '[60]'
+  target_numbers:
+  - 60
+  source_unit_id: page_029_line_020
+  page_number: 29
+- id: cit_0079
+  printed_text: '[32]'
+  target_numbers:
+  - 32
+  source_unit_id: page_029_line_021
+  page_number: 29
+- id: cit_0080
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_030_line_028
+  page_number: 30
+- id: cit_0081
+  printed_text: '[62, Chapter VI, Section 2]'
+  target_numbers:
+  - 62
+  source_unit_id: page_031_line_060
+  page_number: 31
+- id: cit_0082
+  printed_text: '[58,63]'
+  target_numbers:
+  - 58
+  - 63
+  source_unit_id: page_031_line_104
+  page_number: 31
+- id: cit_0083
+  printed_text: '[12,64]'
+  target_numbers:
+  - 12
+  - 64
+  source_unit_id: page_031_line_115
+  page_number: 31
+- id: cit_0084
+  printed_text: '[1]'
+  target_numbers:
+  - 1
+  source_unit_id: page_033_line_021
+  page_number: 33
+- id: cit_0085
+  printed_text: '[66]'
+  target_numbers:
+  - 66
+  source_unit_id: page_034_line_106
+  page_number: 34
+- id: cit_0086
+  printed_text: '[65]'
+  target_numbers:
+  - 65
+  source_unit_id: page_034_line_112
+  page_number: 34
+- id: cit_0087
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_036_line_028
+  page_number: 36
+- id: cit_0088
+  printed_text: '[67]'
+  target_numbers:
+  - 67
+  source_unit_id: page_039_line_078
+  page_number: 39
+- id: cit_0089
+  printed_text: '[68]'
+  target_numbers:
+  - 68
+  source_unit_id: page_039_line_078
+  page_number: 39
+- id: cit_0090
+  printed_text: '[64]'
+  target_numbers:
+  - 64
+  source_unit_id: page_039_line_080
+  page_number: 39
+- id: cit_0091
+  printed_text: '[17]'
+  target_numbers:
+  - 17
+  source_unit_id: page_045_line_005
+  page_number: 45
+- id: cit_0092
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_045_line_043
+  page_number: 45
+- id: cit_0093
+  printed_text: '[69,70]'
+  target_numbers:
+  - 69
+  - 70
+  source_unit_id: page_045_line_062
+  page_number: 45
+- id: cit_0094
+  printed_text: '[18–20]'
+  target_numbers:
+  - 18
+  - 19
+  - 20
+  source_unit_id: page_045_line_062
+  page_number: 45
+- id: cit_0095
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_045_line_066
+  page_number: 45
+- id: cit_0096
+  printed_text: '[71]'
+  target_numbers:
+  - 71
+  source_unit_id: page_048_line_059
+  page_number: 48
+- id: cit_0097
+  printed_text: '[72]'
+  target_numbers:
+  - 72
+  source_unit_id: page_048_line_060
+  page_number: 48
+- id: cit_0098
+  printed_text: '[73]'
+  target_numbers:
+  - 73
+  source_unit_id: page_049_line_021
+  page_number: 49
+- id: cit_0099
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_049_line_068
+  page_number: 49
+- id: cit_0100
+  printed_text: '[34]'
+  target_numbers:
+  - 34
+  source_unit_id: page_049_line_073
+  page_number: 49
+- id: cit_0101
+  printed_text: '[74]'
+  target_numbers:
+  - 74
+  source_unit_id: page_050_line_012
+  page_number: 50
+- id: cit_0102
+  printed_text: '[26,74]'
+  target_numbers:
+  - 26
+  - 74
+  source_unit_id: page_050_line_018
+  page_number: 50
+- id: cit_0103
+  printed_text: '[74]'
+  target_numbers:
+  - 74
+  source_unit_id: page_050_line_060
+  page_number: 50
+- id: cit_0104
+  printed_text: '[75]'
+  target_numbers:
+  - 75
+  source_unit_id: page_050_line_068
+  page_number: 50
+- id: cit_0105
+  printed_text: '[76,77]'
+  target_numbers:
+  - 76
+  - 77
+  source_unit_id: page_051_line_001
+  page_number: 51
+- id: cit_0106
+  printed_text: '[78]'
+  target_numbers:
+  - 78
+  source_unit_id: page_051_line_002
+  page_number: 51
+- id: cit_0107
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_053_line_006
+  page_number: 53
+- id: cit_0108
+  printed_text: '[13,20]'
+  target_numbers:
+  - 13
+  - 20
+  source_unit_id: page_053_line_039
+  page_number: 53
+- id: cit_0109
+  printed_text: '[79]'
+  target_numbers:
+  - 79
+  source_unit_id: page_054_line_018
+  page_number: 54
+- id: cit_0110
+  printed_text: '[80]'
+  target_numbers:
+  - 80
+  source_unit_id: page_054_line_020
+  page_number: 54
+- id: cit_0111
+  printed_text: '[43,44]'
+  target_numbers:
+  - 43
+  - 44
+  source_unit_id: page_055_line_001
+  page_number: 55
+- id: cit_0112
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_055_line_032
+  page_number: 55
+- id: cit_0113
+  printed_text: '[50]'
+  target_numbers:
+  - 50
+  source_unit_id: page_055_line_042
+  page_number: 55
+- id: cit_0114
+  printed_text: '[25]'
+  target_numbers:
+  - 25
+  source_unit_id: page_055_line_079
+  page_number: 55
+- id: cit_0115
+  printed_text: '[23,24]'
+  target_numbers:
+  - 23
+  - 24
+  source_unit_id: page_056_line_026
+  page_number: 56
+- id: cit_0116
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_056_line_053
+  page_number: 56
+- id: cit_0117
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_058_line_007
+  page_number: 58
+- id: cit_0118
+  printed_text: '[53]'
+  target_numbers:
+  - 53
+  source_unit_id: page_058_line_024
+  page_number: 58
+- id: cit_0119
+  printed_text: '[67,68]'
+  target_numbers:
+  - 67
+  - 68
+  source_unit_id: page_058_line_025
+  page_number: 58
+- id: cit_0120
+  printed_text: '[23,81]'
+  target_numbers:
+  - 23
+  - 81
+  source_unit_id: page_058_line_073
+  page_number: 58
+- id: cit_0121
+  printed_text: '[23]'
+  target_numbers:
+  - 23
+  source_unit_id: page_059_line_003
+  page_number: 59
+- id: cit_0122
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_061_line_002
+  page_number: 61
+- id: cit_0123
+  printed_text: '[13]'
+  target_numbers:
+  - 13
+  source_unit_id: page_063_line_053
+  page_number: 63
+- id: cit_0124
+  printed_text: '[57,59]'
+  target_numbers:
+  - 57
+  - 59
+  source_unit_id: page_064_line_046
+  page_number: 64
+- id: cit_0125
+  printed_text: '[32]'
+  target_numbers:
+  - 32
+  source_unit_id: page_065_line_002
+  page_number: 65
+- id: cit_0126
+  printed_text: '[61]'
+  target_numbers:
+  - 61
+  source_unit_id: page_065_line_039
+  page_number: 65
+- id: cit_0127
+  printed_text: '[58,59]'
+  target_numbers:
+  - 58
+  - 59
+  source_unit_id: page_065_line_078
+  page_number: 65
+- id: cit_0128
+  printed_text: '[82, Theorem 4.2]'
+  target_numbers:
+  - 82
+  source_unit_id: page_066_line_006
+  page_number: 66
+- id: cit_0129
+  printed_text: '[80]'
+  target_numbers:
+  - 80
+  source_unit_id: page_069_line_071
+  page_number: 69
+- id: cit_0130
+  printed_text: '[83]'
+  target_numbers:
+  - 83
+  source_unit_id: page_069_line_091
+  page_number: 69
+- id: cit_0131
+  printed_text: '[79]'
+  target_numbers:
+  - 79
+  source_unit_id: page_070_line_046
+  page_number: 70
+- id: cit_0132
+  printed_text: '[24,68]'
+  target_numbers:
+  - 24
+  - 68
+  source_unit_id: page_071_line_063
+  page_number: 71
+- id: cit_0133
+  printed_text: '[33,63]'
+  target_numbers:
+  - 33
+  - 63
+  source_unit_id: page_071_line_091
+  page_number: 71
+- id: cit_0134
+  printed_text: '[54]'
+  target_numbers:
+  - 54
+  source_unit_id: page_074_line_023
+  page_number: 74
+- id: cit_0135
+  printed_text: '[51]'
+  target_numbers:
+  - 51
+  source_unit_id: page_075_line_052
+  page_number: 75
+- id: cit_0136
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_076_line_077
+  page_number: 76
+- id: cit_0137
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_001
+  page_number: 78
+- id: cit_0138
+  printed_text: '[84]'
+  target_numbers:
+  - 84
+  source_unit_id: page_078_line_005
+  page_number: 78
+- id: cit_0139
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_033
+  page_number: 78
+- id: cit_0140
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_078_line_044
+  page_number: 78
+- id: cit_0141
+  printed_text: '[36]'
+  target_numbers:
+  - 36
+  source_unit_id: page_079_line_027
+  page_number: 79
+coverage:
+  recognized_styles:
+  - numeric_bracket_single
+  - numeric_bracket_list
+  - numeric_bracket_range
+  reference_count: 84
+  citation_occurrence_count: 141
+  unreferenced_bibliography_entries: []
+  all_recognized_numbered_labels_resolve: true
+  all_citation_occurrences_resolved: true
+  all_claim_support_verified: false
+  scope_note: Pointer resolution between in-text [n] occurrences and pp. 80-83 bibliography
+    [1]-[84] only; primary-source claim support is evaluated separately.

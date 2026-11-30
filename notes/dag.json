@@ -1,0 +1,570 @@
+{
+  "title": "Chandrasekaran (2026) null-cone quantum gravity: goals, claims, dependencies, checks",
+  "how_to_read": [
+    "goals: target review deliverables. A goal holds only when every claim it depends on passes and its done_when checks pass.",
+    "Executable results concern the named identities, finite diagnostics and source locations. Assessments of the completeness of the gravitational arguments are source-based judgments.",
+    "claims: atomic propositions separated by layer (source_statement, local_checked_result, general_theorem, application_condition, target_audit_claim) with explicit assumptions, mathematical depends_on edges, and defeated_by falsifiers.",
+    "withdrawn: prior reviewer claims overturned by self-audit or external review, preserved openly.",
+    "files: inventory of all deliverables in this bundle."
+  ],
+  "source": {
+    "citation": "Venkatesa Chandrasekaran, 'An algebraic quantization of gravity from the null cone', manuscript dated 23 November 2026; arXiv:2611.34924v1 [hep-th] submitted 25 November 2026 (83 pp.)",
+    "manuscript_date": "2026-11-23",
+    "arxiv_submission_date": "2026-11-25",
+    "url_or_file": "3_paper.pdf",
+    "sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
+    "bytes": 1979526,
+    "pages": 83
+  },
+  "goals": [
+    {
+      "id": "G1",
+      "want": "Six-section back-to-front reader dissection bound to verified checks and PDF render.",
+      "output": "5_dissection.md, 5_dissection.pdf",
+      "needs": [
+        "C1", "C3", "C4", "C5", "C6",
+        "C7a", "C7b", "C7c", "C7",
+        "C8a", "C8", "C9a", "C9",
+        "C10", "C11", "C12a", "C12b", "C12",
+        "C13a", "C13", "C14", "C15", "C16"
+      ],
+      "done_when": [
+        "no in-house terms or forbidden hype vocabulary outside verbatim source quotes",
+        "every >=4-word quotation matches 3_paper.md",
+        "every equation label cited exists in 3_paper.md",
+        "conforms to the 6-section reader design",
+        "5_dissection.pdf carries matching source-sha256 keyword and passes geometry/glyph checks"
+      ]
+    },
+    {
+      "id": "G2",
+      "want": "Constructive, equation-anchored technical letter to the author.",
+      "output": "6_review_for_the_authors.md",
+      "needs": [
+        "C2", "C3", "C4", "C5", "C6",
+        "C7a", "C7b", "C7c", "C7",
+        "C8a", "C8", "C9a", "C9",
+        "C10", "C11", "C12a", "C12b", "C12",
+        "C13a", "C13", "C14", "C15"
+      ],
+      "done_when": [
+        "no in-house terms or forbidden hype vocabulary outside verbatim quotes",
+        "every equation label cited exists in 3_paper.md",
+        "audited constants appear and explicit prose rational equalities evaluate consistently"
+      ]
+    },
+    {
+      "id": "G3",
+      "want": "Clean-room conditional mathematical rewrite and accompanying verification script.",
+      "output": "7_paper_rewritten.md, 7_paper_rewritten_checks.py",
+      "needs": [
+        "C2", "C3", "C4", "C5", "C6",
+        "C7a", "C7b", "C7c", "C7",
+        "C8a", "C8", "C9a", "C9",
+        "C10", "C11", "C12a", "C12b", "C12",
+        "C13a", "C13", "C14"
+      ],
+      "done_when": [
+        "7_paper_rewritten_checks.py exits 0",
+        "H7 does not assume closed thermal trace finiteness to deduce dim H_D < infinity",
+        "no in-house terms or forbidden hype vocabulary"
+      ]
+    },
+    {
+      "id": "G4",
+      "want": "Short public-facing summary posts bound to verified claims.",
+      "output": "4_replies.md",
+      "needs": ["C1", "C6", "C7b", "C7", "C8", "C9", "C11", "C12", "C14"],
+      "done_when": [
+        "each post <= 500 characters",
+        "final post leaves >= 100 characters for link",
+        "no in-house or retired terms",
+        "every quote matches 3_paper.md"
+      ]
+    },
+    {
+      "id": "G5",
+      "want": "Single-command deterministic replay, corruption selftests, and Lean 4 kernel check.",
+      "output": "8_checks.py, 8_proofs.lean",
+      "needs": ["C17", "C18"],
+      "done_when": [
+        "8_checks.py exits 0 only when all claims and goals pass",
+        "8_checks.py --selftest catches all 12 mutation and corruption traps",
+        "lean 8_proofs.lean exits 0 with standard axioms only"
+      ]
+    },
+    {
+      "id": "G6",
+      "want": "Source custody, relational 84-reference join, receipt-bound Pydantic typing, and Rust DAG validation.",
+      "output": "records/source_manifest.json, records/paper_intake.yaml, records/reference_ledger.yaml, records/check_execution_receipt.json, records/typed_claim_reviews.json, records/claim_dag.json, records/claim_dag_validation_receipt.json",
+      "needs": ["C1", "C16", "C17", "C18"],
+      "done_when": [
+        "all 83 pages and 6,614 source units verified against 3_paper.md and source_manifest.json",
+        "all 84 references and 141 in-text citations verified by full relational join",
+        "build_records.py without an execution receipt emits unreviewed claims only",
+        "Rust validate_claim_dag exits 0 with all 3 negative controls passing"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "layer": "source_statement",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "depends_on": [],
+      "check": "source_custody_and_quotes",
+      "says": "Pinned source 3_paper.pdf (manuscript date 2026-11-23; arXiv submission 2026-11-25) has 83 pages, 1,979,526 bytes, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af, 6,614 extracted source units, 552 detected equation tags, and 84 references; 3_paper.md reproduces deterministically from records/source_units.jsonl, p. 12 documents pypdf clipped-subgraph ghosting absent in PyMuPDF, and p. 48 interleaves footnote equations (5.60)-(5.61) and (5.63)-(5.64).",
+      "assumptions": [
+        "Pinned PDF 3_paper.pdf is the primary source artifact",
+        "PyMuPDF text extraction with ligature and line-break hyphenation normalization"
+      ],
+      "rests_on": "records/source_manifest.json, records/source_units.jsonl, records/transcription_notes.json, 3_paper.md",
+      "defeated_by": "Any byte or line discrepancy between 3_paper.pdf, records/source_units.jsonl, records/source_manifest.json, and 3_paper.md."
+    },
+    {
+      "id": "C2",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "jt_prologue_clock_and_weyl",
+      "says": "In JT gravity (Section 2), the regularized affine clock u_*(w) in (2.4c) vanishes at epsilon=1, approaches L_AdS sinh(w/(2 L_AdS)) at epsilon=0, satisfies dPhi = c sin(tau)/cos(sigma) vanishing at both corners in (2.9b), and yields 2*pi*n*hbar*int u_* |h(u_*)|^4 du_* in (2.15) on the orthonormal family Psi_n at fixed corner dilatons.",
+      "assumptions": [
+        "2D AdS_2 metric (2.3) with massless scalar matter and cap parameter lambda_c = epsilon*w/2"
+      ],
+      "rests_on": "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)",
+      "defeated_by": "Algebraic failure of (2.4c), (2.9b), or the Weyl dilation expectation (2.15)."
+    },
+    {
+      "id": "C3",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "plebanski_and_raychaudhuri_clock",
+      "says": "On a declared invertible-tetrad Plebanski branch (3.4) and caustic-free expanding null cone B_epsilon (Section 3.2), rho(v) with d_u rho = p_{epsilon,y} exp(-Xi_y(v)) solves the Raychaudhuri equation (3.25f)-(3.26d), and u_*(y) = rho_S(y) int_epsilon^1 exp(Xi_y(v)) dv in (3.27) is invariant under positive affine rescalings; extending beyond fixed covers requires compatible refinement/transport maps or a cover-independent quantum construction.",
+      "assumptions": [
+        "Invertible tetrad branch (3.4) and smooth caustic-free truncated null cone B_epsilon (3.18)"
+      ],
+      "rests_on": "3_paper.pdf pp. 12-17, eqs. (3.4)-(3.5), (3.18), (3.25f)-(3.31)",
+      "defeated_by": "Failure of the Raychaudhuri ODE (3.25f) or rescaling invariance of (3.27)."
+    },
+    {
+      "id": "C4",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "unimodular_conformal_metric",
+      "says": "The unimodular parametrization qbar_AB(z1, z2) in (4.21a) has det(qbar) = 1 identically and induces the DeWitt metric (1/2) qbar^{AC} qbar^{BD} delta qbar_AB delta' qbar_CD = delta z^1 delta' z^1 + exp(2 z^1) delta z^2 delta' z^2 in (4.21b)-(4.21c), making the ordered integrand in (4.22) formally nonnegative.",
+      "assumptions": [
+        "Smooth 2x2 unimodular symmetric matrix coordinates (z^1, z^2) in (4.21a)"
+      ],
+      "rests_on": "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)",
+      "defeated_by": "Symbolic failure of det(qbar)=1 or the induced quadratic form diag(1, exp(2 z^1))."
+    },
+    {
+      "id": "C5",
+      "layer": "application_condition",
+      "role": "assumes",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C1", "C4"],
+      "check": "algebra_extension_and_unitarity",
+      "says": "Given a nonzero gravitational C* quotient and faithful incoming embedding, the chosen pure extension in (4.16) gives the irreducible GNS representation in (4.17)-(4.18). Footnote 20 leaves extension equivalence open. The cited scalar-field construction on fixed Minkowski space leaves gravitational applicability and the regularity needed later to justify.",
+      "assumptions": [
+        "A nonzero quotient by the seminorm kernel and faithful embedding of the incoming Weyl algebra"
+      ],
+      "rests_on": "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)",
+      "defeated_by": "A gravitational construction establishing these embedding, regularity, continuity and domain properties for the declared deformations."
+    },
+    {
+      "id": "C6",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "li2_pair_amplitude_and_gn_limit",
+      "says": "In one angular channel summing all radial modes k >= 1 with (Delta q_k)^2 = 1/(2 s k) and g = 1/s > 0 in (4.32)-(4.33), A(g) = (g^2/2) Li_2(exp(-2 i g)) satisfies the truncation bound |A(g) - A_N(g)| <= g^2/(2 N), has finite-N cubic Taylor coefficient -i H_N in (4.34), and obeys the exact small-g expansion (pi^2 g^2)/12 - (pi g^3)/2 + i g^3 [log(2 g) - 1] + O(g^4) whose nonanalytic g^3 log g term explains the -i H_N divergence; the affine shift 1/(s omega_1) is inserted externally (fn. 17).",
+      "assumptions": [
+        "Single fixed angular harmonic (l, m, p), radial variances 1/(2 s k), and prescribed shift 1/(s omega_1) in (4.32)"
+      ],
+      "rests_on": "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17",
+      "defeated_by": "Failure of the Li_2 series bound |A - A_N| <= g^2/(2N), cubic coefficient -i H_N, or small-g expansion."
+    },
+    {
+      "id": "C7a",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C4"],
+      "check": "uv_angular_multiplicity_and_spectral_mass",
+      "says": "Angular tensor-harmonic multiplicity satisfies sum_{l=2}^L (2l+1) = (L+1)^2 - 4 exactly, so any sum with a uniform positive per-mode floor c > 0 diverges as L -> infinity (zero_point_angular_sum_diverges); independently, on any closed densely defined nonnegative self-adjoint T, 1_{[0,ell]}(T) psi -> psi holds even when <psi, T psi> = +infinity, as illustrated by T e_n = 2^n e_n with |psi_n|^2 = 2^{-n} having spectral mass 1 - 2^{-N} (infinite_mean_finite_cutoff_mass).",
+      "assumptions": [
+        "Uniform positive per-mode floor c > 0 for the divergence implication; diagonal self-adjoint model for the spectral-mass witness"
+      ],
+      "rests_on": "8_proofs.lean zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass; 8_checks.py",
+      "defeated_by": "Arithmetic failure of sum_{l=2}^L (2l+1) = (L+1)^2 - 4 or the 1 - 2^{-N} spectral-mass identity."
+    },
+    {
+      "id": "C7b",
+      "layer": "application_condition",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C1", "C7a"],
+      "check": "uv_cutoff_heuristic_and_nonuniform_limit",
+      "says": "At positive fixed area (C.11)-(C.14) give the monotone clock form limit on M = closure(Dom Q), with projections extended by zero on its orthogonal complement. The limiting finite-reading probability of the normalized Gaussian is ||P_M Omega_A||^2. Positive overlap suffices for some nonzero finite projection, while (5.19) needs unit overlap. (C.15a)-(C.16d) treat a finite set of modes and Footnote 18 calls the noncommuting estimate heuristic.",
+      "assumptions": [
+        "Monotone convergence in the focusing cutoff at fixed area and spectral calculus on M. Field regulator removal is a separate limit."
+      ],
+      "rests_on": "3_paper.pdf pp. 30-31, 35-38, 65-67, eqs. (4.22), (4.26), (5.16), (C.11)-(C.16d), fn. 18",
+      "defeated_by": "A regulator-controlled Gaussian support estimate for the actual noncommuting clock establishing (5.19)."
+    },
+    {
+      "id": "C7c",
+      "layer": "general_theorem",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "spectral_markov_and_projector_lemmas",
+      "says": "For m orthonormal form-domain vectors satisfying <e_i, T e_i> <= E < Lambda on a nonnegative spectrum, Bessel's inequality yields rank 1_{[0,Lambda)}(T) >= m(1 - E/Lambda) (spectral_markov_rank_bound); in the two-cutoff model, k + l(l+1)/k <= B bounds both k <= B and l(l+1) <= B^2 (two_cutoff_mode_cost_bounds); (D.40) satisfies v/8 - (1-v)v/8 = v^2/8; and noncommuting projectors [P, Q] != 0 have non-projector product PQ, distinguishing range intersection from product or sequential projection.",
+      "assumptions": [
+        "Orthonormality, common form-domain membership, and <e_i, T e_i> <= E < Lambda on the finite spectral carrier"
+      ],
+      "rests_on": "8_proofs.lean spectral_markov_rank_bound, two_cutoff_mode_cost_bounds, second_arg_invariant_pred_unbounded_and_penalty_bound; 3_paper.pdf (D.40)",
+      "defeated_by": "Counterexample violating m*Lambda <= Lambda*R + m*E under the stated hypotheses."
+    },
+    {
+      "id": "C7",
+      "layer": "target_audit_claim",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C1", "C7c"],
+      "check": "uv_zero_point_and_angular_blindness",
+      "says": "Appendix D.3 independently bounds one-loop occupations and nonlinear classical angular concentration at fixed corner data in (D.50)-(D.55). Quantum spectral rank requires a further argument. Applying the Markov lower bound to the clock would require arbitrarily large orthonormal form-domain families with one E < Lambda. Neither such families nor the actual gravitational projection commutator are exhibited here.",
+      "assumptions": [
+        "Definition (5.2), independent focusing check (D.40), and nonlinear classical decline of local radiative symplectic area (D.55)."
+      ],
+      "rests_on": "3_paper.pdf pp. 35, 73-76, eqs. (5.2), (D.38)-(D.55). C7c is a finite diagnostic.",
+      "defeated_by": "A spectral estimate for the actual clock, or explicit orthonormal families meeting that uniform bound."
+    },
+    {
+      "id": "C8a",
+      "layer": "general_theorem",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "bounded_area_trace_iff_finite_dim",
+      "says": "For 0 <= s <= s_* I, a rank-N projection P satisfies N exp(-s_*) <= Tr(P exp(-s) P) <= N. Taking the supremum over all finite-rank compressions shows that finite trace on this sector is equivalent to finite dimension. Independent closed gluing could establish either conclusion.",
+      "assumptions": [
+        "Bounded nonnegative operator 0 <= s <= s_* I and C_D^dagger C_D = exp(-s) on H_D"
+      ],
+      "rests_on": "3_paper.pdf pp. 39-40, eqs. (5.21d), (5.23b); 7_paper_rewritten.md P5a",
+      "defeated_by": "An infinite orthonormal family on which Tr(exp(-s)) < infinity while 0 <= s <= s_* I."
+    },
+    {
+      "id": "C8",
+      "layer": "target_audit_claim",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C7b", "C8a"],
+      "check": "boosted_correlator_and_cycle_bound",
+      "says": "The relative boost ratio in (5.29) equals 4 exp(eta)/(1+exp(eta))^2 = 1 - tanh^2(eta/2) exactly and the finite cycle-averaging inequality holds (cycle_variance_bound_and_sign_obstruction), while one-cut Cauchy-Schwarz (4.30) does not supply closed-gluing convergence; without assuming Tr(C_D^dagger C_D) < infinity (which is already equivalent to dim H_D < infinity by C8a), the cycle-permutation deduction (5.30)-(5.38) remains conditional on H_D non-triviality, compatibility of projected boundary data under relative-boost gluing at S, closed cycle-gluing convergence, and saddle remainder bounds.",
+      "assumptions": [
+        "Equations (4.30), (5.21)-(5.39), and (D.22)-(D.36) in 3_paper.pdf"
+      ],
+      "rests_on": "3_paper.pdf pp. 32, 39-43, 70-73; 8_proofs.lean cycle_variance_bound_and_sign_obstruction; C8a",
+      "defeated_by": "Nonperturbative proof of closed cycle-gluing convergence, compatibility of projected boundary data under relative-boost gluing at S, and saddle remainder control without presupposing Tr(exp(-s)) < infinity."
+    },
+    {
+      "id": "C9a",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "disjoint_factorization_and_2p_identity",
+      "says": "For c_a = v_a (1_I(A_a) - p) with sum_a v_a = 1 and p = sum_{a in I} v_a in (0, 1), exact algebra gives sum_a c_a = 0, sum_a |c_a| = 2 p (1 - p), and finite L1 factorization sum_{i,a} |w_i c_a| = 2 p (1 - p) sum_i w_i (disjoint_product_l1_sum_factorizes); for (+1/4, -1/4) rows, completed rows sum to 0 while negative-only finite subsets sum to -N/4 (disjoint_cut_paired_zero_vs_neg_subset), and unbounded Nat prefix sums are equivalent to negative-multiplied unboundedness below (nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below).",
+      "assumptions": [
+        "Nonnegative weights w_i >= 0, normalized weights sum_a v_a = 1, and 0 < p < 1 on finite index sets"
+      ],
+      "rests_on": "8_proofs.lean disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset, nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below",
+      "defeated_by": "Algebraic failure of sum_a |c_a| = 2p(1-p) or finite product L1 factorization."
+    },
+    {
+      "id": "C9",
+      "layer": "target_audit_claim",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C8", "C9a"],
+      "check": "ads_disjoint_cut_convergence",
+      "says": "Combining C9a's exact coefficient sum_{i,a} |w_i c_a| = 2 p (1 - p) Z_beta with the standard scalar theorem equating unconditional arbitrary-finite-subset convergence and absolute summability, unconditional subset convergence in (5.44) on AdS sqcup D has the exact trace-class strength Z_beta < infinity; row cancellation and one-cut Cauchy-Schwarz alone do not establish it, though an independently justified closed-gluing axiom could supply that stronger premise.",
+      "assumptions": [
+        "Standard real/complex analysis equivalence between unconditional finite-subset net convergence and absolute summability (applied to C9a)"
+      ],
+      "rests_on": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); C9a",
+      "defeated_by": "An independently justified closed-gluing convergence principle proving unconditional arbitrary-subset convergence in (5.44) without assuming Z_beta < infinity."
+    },
+    {
+      "id": "C10",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C9"],
+      "check": "minimal_projection_sector",
+      "says": "Because p. 45 defines the boundary von Neumann algebra M_partial to include bounded functions of the Hamiltonian, once a finite-multiplicity ground state exists (inheriting C9's trace-class/spectral obligation), its spectral projection belongs to M_partial by spectral calculus without needing a separate extrapolation of [17]; on the stated cyclic sector, minimal projection rank-one structure yields the checked algebraic sandwich O_i P_0 O_j^dagger = |v_i><v_j| in (5.47)-(5.48) (given_rank_one_projector_sandwich).",
+      "assumptions": [
+        "Existence of a finite-multiplicity ground state of H_hat (from C9) and cyclic-sector minimal-projection rank-one hypothesis"
+      ],
+      "rests_on": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit; C9",
+      "defeated_by": "Failure of spectral calculus membership for bounded Borel functions of H_hat or failure of the rank-one sandwich identity."
+    },
+    {
+      "id": "C11",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1", "C8"],
+      "check": "schwarzschild_sen_log_coefficient",
+      "says": "The one-loop determinant ratio in (5.67c) cancels smooth bulk and cap terms and retains the corner Euler term. Its coefficient 106/45, the measure shift alpha = 257/90, q = 257/302 and the fixed-mass conversion agree. Footnote 23 gives x^2 = 257/347, compatible with fixing the limiting ratio along a scaling family. Applying the saddle result to the full projected trace requires ensemble and saddle control.",
+      "assumptions": [
+        "Marginality on the smooth Schwarzschild saddle and smooth-term cancellation in the one-loop logarithmic determinant ratio."
+      ],
+      "rests_on": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency",
+      "defeated_by": "A different logarithmic contribution in the declared one-loop ratio, or an ensemble estimate controlling the full projected trace."
+    },
+    {
+      "id": "C12a",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "horizon_residue_integral_and_wick",
+      "says": "Contour residue summation at poles z_n = i n establishes int_0^infty x cos(a x) / sinh(pi x) dx = 1 / (4 cosh^2(a/2)) analytically for real a, which at a = log(u_L / u_R) for u_L, u_R > 0 yields -c_perp / (u_L + u_R)^2 in (5.76) identically (cross-checked by quadrature), and Gaussian Wick pairings under the stated free-falling state model give the factor 2 in (5.77b).",
+      "assumptions": [
+        "Positive affine parameters u_L, u_R > 0 in the linearized regime ell_P << u_L, u_R << r_h and Gaussian Hartle-Hawking quadrupole state (5.75)"
+      ],
+      "rests_on": "3_paper.pdf pp. 50-51, eqs. (5.75)-(5.77b)",
+      "defeated_by": "Residue or symbolic failure of int_0^infty x cos(ax)/sinh(pi x) dx = 1/(4 cosh^2(a/2))."
+    },
+    {
+      "id": "C12b",
+      "layer": "general_theorem",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "gram_schur_finite_completeness_lemma",
+      "says": "For any supplied PSD rational Gram matrix, S = G_{CC} - G_{CP} G_{PP}^+ G_{PC} in scripts/gram_audit.py certifies complete_for_supplied_connected_preparations (S = 0 iff supplied C states lie in the span of supplied P states, gram_orthogonal_residual_iff_in_span); on C^2 tensor C^2, P = {|00>} and C = {|11>} give sampled residual S = [[1]] even though the full space factorizes (enlarging P to the 4-state product basis gives S = [[0]]), showing S > 0 on an incomplete sample does not refute global factorization.",
+      "assumptions": [
+        "Finite symmetric PSD rational Gram matrix with designated product-preparation prefix"
+      ],
+      "rests_on": "scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean gram_orthogonal_residual_iff_in_span, gram_example_schur_witness, int_additive_defect_vanishes_iff_zero",
+      "defeated_by": "Discrepancy between exact Schur complement rank and orthogonal-projection residual rank on a PSD rational Gram matrix."
+    },
+    {
+      "id": "C12",
+      "layer": "target_audit_claim",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C12b"],
+      "check": "two_boundary_factorization_and_correlator",
+      "says": "Section 5.4 argues for (5.71) by gluing a connected filling to a time reflection and inserting both boundary bases. If this accounts for full norms on all allowed connected fillings, (5.73) follows by Parseval. C12b tests completeness only relative to the sampled product preparations.",
+      "assumptions": [
+        "Equations (5.71)-(5.73) on p. 50 of 3_paper.pdf"
+      ],
+      "rests_on": "3_paper.pdf pp. 49-50, eqs. (5.71)-(5.73); C12b",
+      "defeated_by": "An isometry proof for the full space of allowed connected fillings, or a gravitational filling with an omitted orthogonal component."
+    },
+    {
+      "id": "C13a",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "depends_on": ["C1"],
+      "check": "second_variation_and_kernel_vs_commutator",
+      "says": "Expanding exact classical solution families in (6.6)-(6.12) satisfies the second-variation identity and keeps finite linear combinations of tangent modes on shell (E^{(1)}[delta_I g] = 0); Appendix D.2 (p. 71) explicitly states local vacuum singularity subtraction before coincidence; and exact matrix witnesses confirm that preserving ker L (S(ker L) <= ker L) is strictly weaker than full commutation [L, S] = 0.",
+      "assumptions": [
+        "Smooth second-order expansion around classical solutions and finite-dimensional linear test operators"
+      ],
+      "rests_on": "3_paper.pdf pp. 52-54, 71, eqs. (6.6)-(6.15), (D.21)",
+      "defeated_by": "Algebraic failure of the second-variation expansion or of the non-commuting kernel-preserving operator witness."
+    },
+    {
+      "id": "C13",
+      "layer": "target_audit_claim",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C5", "C13a"],
+      "check": "semiclassical_and_backreaction",
+      "says": "In Section 6 the covariance pairs tangent variations of solutions, which are already on shell. Appendix D.2 prescribes local vacuum subtraction before coincidence. The remaining question is the full renormalized graviton tensor or equivalent reduced-phase-space prescription, the finite local terms and their Ward/Bianchi identity. Generic matrix filters do not test conservation in gravity.",
+      "assumptions": [
+        "Equations (6.1)-(6.16) and Appendix D.2 p. 71 in 3_paper.pdf"
+      ],
+      "rests_on": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21); C5; C13a",
+      "defeated_by": "A prescription fixing or characterizing the finite ambiguities in (6.13) with a Ward/Bianchi check for the renormalized coincident tensor."
+    },
+    {
+      "id": "C14",
+      "layer": "target_audit_claim",
+      "role": "assumes",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C8", "C9", "C12"],
+      "check": "lorentzian_axioms_and_d40_weight",
+      "says": "Appendix E.2 gives the conditional Lorentzian-to-Euclidean implication. Applying it to gravity in E.3 uses (5.39c), (5.45), and trace closure (E.15a). The application inherits the earlier gluing questions.",
+      "assumptions": [
+        "Text of Appendix E.2-E.3 pp. 76-80 in 3_paper.pdf"
+      ],
+      "rests_on": "3_paper.pdf pp. 76-80, eqs. (E.1)-(E.18); C8; C9; C12",
+      "defeated_by": "A resolution of the earlier trace and closure questions or an independent derivation of those inputs."
+    },
+    {
+      "id": "C15",
+      "layer": "source_statement",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C1", "C6", "C7a", "C8", "C11"],
+      "check": "author_review_numbers_and_quotes",
+      "says": "All named audited symbolic/rational expressions appear in 6_review_for_the_authors.md with arithmetically consistent explicit rational equalities, zero retired Lean theorem names appear across the bundle, and every cited equation tag and >=4-word verbatim quotation in 5_dissection.md, 6_review_for_the_authors.md, and 4_replies.md matches 3_paper.md as a normalized substring.",
+      "assumptions": [
+        "Substring quotation normalization and explicit rational-equality parsing over audited constants"
+      ],
+      "rests_on": "5_dissection.md, 6_review_for_the_authors.md, 4_replies.md, 3_paper.md",
+      "defeated_by": "Any missing equation tag, unmatched >=4-word quotation, retired Lean symbol, or false explicit equality involving an audited constant."
+    },
+    {
+      "id": "C16",
+      "layer": "source_statement",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "depends_on": ["C1"],
+      "check": "reference_ledger_bidirectional",
+      "says": "Recomputing the full relational join between records/reference_ledger.yaml and records/source_units.jsonl confirms that all 84 bibliography entries [1]-[84] and all 141 in-text citation occurrences resolve to existing source units with matching printed text, page numbers, valid target numbers 1..84, and exact reconstructed reverse citation_ids; primary-source claim support remains unverified.",
+      "assumptions": [
+        "Captured bibliography [1]-[84] and numeric bracket citation occurrences in records/source_units.jsonl"
+      ],
+      "rests_on": "records/reference_ledger.yaml, records/source_units.jsonl",
+      "defeated_by": "Any dangling source_unit_id, out-of-range target reference, mismatched printed bracket text, or discrepant reverse citation_ids list."
+    },
+    {
+      "id": "C17",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "depends_on": ["C1"],
+      "check": "pydantic_typing_and_staleness",
+      "says": "Inventory generation without an execution receipt emits zero supported reviews (all unreviewed), receipt-bound evaluation validates all 24 TypedClaim and ClaimReview records with non-empty depends_on edges, and mutating an upstream assumption on an A -> B -> C chain with unrelated D flips A to STALE and withholds grounding from B and C while keeping D supported and grounded.",
+      "assumptions": [
+        "Content-addressed SHA-256 claim hashing and topological grounding in apps.codex_papers.domain.models.paper_typing"
+      ],
+      "rests_on": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py",
+      "defeated_by": "Generator minting SUPPORTED status without a matching execution receipt, or failure of assumption-change invalidation along A -> B -> C."
+    },
+    {
+      "id": "C18",
+      "layer": "local_checked_result",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "lean",
+      "depends_on": ["C1"],
+      "check": "lean_kernel_and_rust_dag",
+      "says": "8_proofs.lean compiles under Core Lean 4.33.0 with zero sorry and standard axioms only across all 18 bounded theorems (with finite hypotheses carried explicitly), and records/claim_dag.json passes Rust validate_claim_dag with all 3 structural negative controls.",
+      "assumptions": [
+        "Local Lean 4.33.0 kernel and engine_wdp validate_claim_dag structural validator"
+      ],
+      "rests_on": "8_proofs.lean, records/claim_dag.json, records/claim_dag_validation_receipt.json",
+      "defeated_by": "Non-zero Lean exit, sorryAx or custom axiom usage, or structural/hash mismatch in validate_claim_dag."
+    }
+  ],
+  "withdrawn": [
+    {
+      "id": "W1",
+      "said": "Footnote 23's relation q = 2 x^2 / (1 + x^2) in (5.61) depends continuously on the free ratio x = (1 - epsilon) r_h / l(D) and therefore contradicts the constant q = 257/302 in (5.68).",
+      "why": "Exact rational calculation showed that on the asymptotic one-loop thermal ensemble rho_D at fixed Schwarzschild area expectation 4*pi*r_h^2 = <A>_l, alpha = q/(2(1-q)) = 257/90 gives the limiting consistency relation x^2 = alpha/(alpha+1) = 257/347, at which 2*x^2/(1+x^2) = 257/302 identically (and q^2 < x^2 < q respects (5.54b)-(5.54c)). The genuine issue is p. 47 treating l(D)/r_h as independent of q, plus imposing marginality classically on the saddle in (5.66).",
+      "caught_by": "self-audit and exact rational verification (8_proofs.lean sen_log_coefficient_and_fn23_consistency)"
+    },
+    {
+      "id": "W2",
+      "said": "Equation (4.34) writes |_{G_N=0} while retaining G_N^3 / s^3, which annihilates the G_N^3 Taylor term.",
+      "why": "With s = A/(4 G_N hbar), (4.34) uses standard Taylor notation (g^3/3!) A_N'''(0) where evaluation at zero applies to the derivative d^3/dG_N^3[...] and leaves the outer G_N^3 intact; exact rational computation recovers -i H_N, explained analytically by the nonanalytic i g^3 log(2g) term in Li_2(e^{-2ig}).",
+      "caught_by": "exact rational Taylor check and small-g Li_2 expansion in 8_checks.py::li2_pair_amplitude_and_gn_limit"
+    },
+    {
+      "id": "W3",
+      "said": "Keeping smearing fixed in (6.14) universally invalidates the linearized vacuum equation E^{(1)}[h] = 0 used in (6.15), or requires full commutation [E^{(1)}, S] = 0.",
+      "why": "Section 6.2 constructs delta_I g from tangent variations of exact classical solutions (6.6)-(6.12), so finite linear combinations remain in ker E^{(1)}. Moreover, preserving ker E^{(1)} (S(ker E^{(1)}) <= ker E^{(1)}) is strictly weaker than full commutation [E^{(1)}, S] = 0. The actual obligation is identifying the paper's specific smearing map S and verifying S(ker E^{(1)}) <= ker E^{(1)}.",
+      "caught_by": "exact Fraction kernel-preserving non-commuting matrix witness in 8_checks.py::second_variation_and_kernel_vs_commutator"
+    },
+    {
+      "id": "W4",
+      "said": "Section 6.2 omits local singularity subtraction at coincidence p' -> p in (6.14).",
+      "why": "Appendix D.2 (p. 71, immediately before (D.21), citing (6.14)) explicitly states local vacuum singularity subtraction before coincidence in both affine and transverse coordinates [33, 63]. What remains open is specifying the full graviton tensor prescription in (6.13) beyond scalar results, controlling finite ambiguities, and verifying Ward/Bianchi conservation after subtraction.",
+      "caught_by": "primary-source audit of 3_paper.md p. 71 and 8_checks.py::semiclassical_and_backreaction"
+    },
+    {
+      "id": "W5",
+      "said": "Divergent Gaussian expectation of (4.22) is unconditionally proved by mode counting alone or shows that the finite-clock sector is empty.",
+      "why": "Mode counting sum_{l=2}^L (2l+1) = (L+1)^2 - 4 establishes divergence only conditionally on a uniform positive per-mode lower bound for the nonlinear operator (4.22). Furthermore, by the spectral theorem on any closed densely defined self-adjoint T >= 0, 1_{[0,ell]}(T) psi -> psi holds even when <psi, T psi> = +infinity (witnessed by T e_n = 2^n e_n, |psi_n|^2 = 2^-n). The actual debt is constructing the closed densely defined limiting form/operator beyond finite L and Footnote 18's heuristic.",
+      "caught_by": "review audit and exact Fraction counterexample in 8_checks.py and 8_proofs.lean infinite_mean_finite_cutoff_mass"
+    },
+    {
+      "id": "W6",
+      "said": "Classical amplitude rescaling proves P_D admits infinitely many orthogonal quantum states under one cutoff, Appendix D.3 omits occupation bounds, and (4.16) raises a Kadison-Singer uniqueness obstruction.",
+      "why": "Appendix D.3 explicitly discusses occupation bounds sum_i n_i nu_i <= Q_*; the sharper question is what proves that one-loop transverse-focusing sector controls the full clock-projected space in (5.2) against the spectral Markov bound rank 1_{[0,Lambda)}(T) >= m(1 - E/Lambda). Likewise, choosing a pure extension omega via [60] is an existence step with equivalence deferred in fn. 20.",
+      "caught_by": "primary-source check of Appendix D.3 and spectral Markov bound in 8_proofs.lean"
+    },
+    {
+      "id": "W7",
+      "said": "Section 5.2's minimal-projection argument on p. 45 requires an unproved nonperturbative extrapolation of [17] to place the ground-state projector Q_0 inside the boundary algebra M_partial.",
+      "why": "Page 45 defines the boundary von Neumann algebra M_partial to contain bounded functions of the Hamiltonian. Once a finite-multiplicity ground state exists, its spectral projection Q_0 = 1_{{E_0}}(H_hat) belongs to M_partial automatically by bounded Borel spectral calculus, without needing [17]. The real inherited obligation is C9's earlier trace-class/spectral step establishing the ground state.",
+      "caught_by": "forward source reconstruction of p. 45 definition of M_partial and spectral calculus"
+    },
+    {
+      "id": "W8",
+      "said": "Any baby-universe or disconnected-topology cross-correlation necessarily produces a positive Schur Gram residual S > 0, or S > 0 on a finite sample refutes global Hilbert-space factorization.",
+      "why": "Correlations can exist inside a fully factorized Hilbert space, and S = G_{CC} - G_{CP} G_{PP}^+ G_{PC} measures span deficiency relative to the supplied product preparations only (for example, on C^2 tensor C^2, P = {|00>} and C = {|11>} give S = [[1]] even though the space factorizes, and adding the full 4-state product basis gives S = [[0]]). Moreover, adding Tr(e^{-s}) < infinity to H7 in the clean-room rewrite was circular because 0 <= s <= s_* I already makes Tr(e^{-s}) < infinity equivalent to dim H_D < infinity.",
+      "caught_by": "exact C^2 tensor C^2 Gram sample counterexample and bounded-area trace equivalence C8a"
+    }
+  ],
+  "files": [
+    {"file": "1_README.md", "role": "Folder guide, epistemic rules, 7-dimension coverage, replay commands"},
+    {"file": "2_dag.json", "role": "Goal, layered atomic claim, mathematical dependency, check, and withdrawal graph"},
+    {"file": "3_paper.pdf", "role": "Pinned byte-exact copy of the 83-page preprint"},
+    {"file": "3_paper.md", "role": "Full-text 83-page reading edition extracted deterministically via PyMuPDF"},
+    {"file": "4_replies.md", "role": "Six short public posts bound to verified claims"},
+    {"file": "5_dissection.md", "role": "Canonical 6-section back-to-front reader dissection"},
+    {"file": "5_dissection.pdf", "role": "Typeset PDF built from 5_dissection.md with source-sha256 keyword binding"},
+    {"file": "6_review_for_the_authors.md", "role": "Constructive, equation-anchored letter to the author"},
+    {"file": "7_paper_rewritten.md", "role": "Clean-room conditional mathematical reconstruction (non-circular H7/P5)"},
+    {"file": "7_paper_rewritten_checks.py", "role": "SymPy/NumPy/SciPy/Fraction checks for 7_paper_rewritten.md"},
+    {"file": "8_checks.py", "role": "Deterministic replay, --emit-receipt evaluator, --selftest (12 traps), and --pdf gate"},
+    {"file": "8_proofs.lean", "role": "Core Lean 4.33.0 bounded proofs (no Mathlib, zero sorry, 18 verified theorems)"},
+    {"file": "scripts/gram_audit.py", "role": "Exact rational Schur completeness auditor for supplied PSD Gram matrices"},
+    {"file": "scripts/build_paper_edition.py", "role": "Deterministic PDF intake and extraction generator"},
+    {"file": "scripts/build_records.py", "role": "Unreviewed claim inventory generator and receipt-bound ClaimReview builder"},
+    {"file": "records/", "role": "Intake manifest, 83-page custody YAML, 84-ref ledger, gram_example.json, execution receipt, Pydantic reviews, Rust DAG receipt, PDF validation"}
+  ]
+}
