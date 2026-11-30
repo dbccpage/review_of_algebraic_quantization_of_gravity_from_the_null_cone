@@ -1,0 +1,445 @@
+{
+  "checks": [
+    {
+      "calculation": "JT clock at the coincident caps",
+      "id": 1,
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "calculation": "JT clock at the uncut endpoint",
+      "id": 2,
+      "passed": true,
+      "value": 1.2397378971209225
+    },
+    {
+      "calculation": "Homogeneous dilaton at the corner",
+      "id": 3,
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "calculation": "JT Weyl dilation on 2000 grid points",
+      "id": 4,
+      "passed": true,
+      "value": [
+        [
+          10.416646880048408,
+          10.416859851376719
+        ],
+        [
+          15.624595124606595,
+          15.62528977706508
+        ]
+      ]
+    },
+    {
+      "calculation": "Raychaudhuri chain-rule residual",
+      "id": 5,
+      "passed": true,
+      "value": "0"
+    },
+    {
+      "calculation": "Unimodular determinant polynomial identity",
+      "id": 6,
+      "passed": true,
+      "value": true
+    },
+    {
+      "calculation": "DeWitt bilinear metric polynomial identity",
+      "id": 7,
+      "passed": true,
+      "value": true
+    },
+    {
+      "calculation": "Dilogarithm radial sums and absolute tail bounds",
+      "id": 8,
+      "passed": true,
+      "value": [
+        0.00011403369302018528,
+        4.971304116703309e-6,
+        2.0091739358733256e-7,
+        0.0012105989716154869,
+        0.00007485083021099826,
+        0.001144346380955344,
+        0.00005103669624999719,
+        2.0134439204968263e-11
+      ]
+    },
+    {
+      "calculation": "Small-coupling logarithmic term",
+      "id": 9,
+      "passed": true,
+      "value": [
+        [
+          8.208967370973183e-7,
+          -7.214608153977747e-9
+        ],
+        [
+          2.0542044006517892e-7,
+          -9.884694116088734e-10
+        ]
+      ]
+    },
+    {
+      "calculation": "Imaginary cubic coefficient of the finite radial series",
+      "id": 10,
+      "passed": true,
+      "value": [
+        "-1",
+        "-3/2",
+        "-11/6",
+        "-761/280",
+        "-2436559/720720"
+      ]
+    },
+    {
+      "calculation": "Harmonic growth",
+      "id": 11,
+      "passed": true,
+      "value": 6.79282342999052
+    },
+    {
+      "calculation": "Bounded-area trace on finite compressions",
+      "id": 12,
+      "passed": true,
+      "value": [
+        1.0,
+        3.169543695177037,
+        12.608438488627343,
+        50.380662436836474,
+        1.0,
+        1.9123495403849313,
+        7.062257557657102,
+        27.806893654039285,
+        1.0,
+        1.2312875431838994,
+        3.5106947861528113,
+        13.02503934525104
+      ]
+    },
+    {
+      "calculation": "Relative boost of the shear correlator",
+      "id": 13,
+      "passed": true,
+      "value": 0.7115777625872228
+    },
+    {
+      "calculation": "Boost reduction",
+      "id": 14,
+      "passed": true,
+      "value": 0.28842223741277717
+    },
+    {
+      "calculation": "Gauss equation on the flat sphere",
+      "id": 15,
+      "passed": true,
+      "value": "0"
+    },
+    {
+      "calculation": "Euler contribution to the logarithmic coefficient",
+      "id": 16,
+      "passed": true,
+      "value": "106/45"
+    },
+    {
+      "calculation": "Area-measure shift and q",
+      "id": 17,
+      "passed": true,
+      "value": [
+        "257/90",
+        "257/302"
+      ]
+    },
+    {
+      "calculation": "Fixed-mass conversion and limiting ratio",
+      "id": 18,
+      "passed": true,
+      "value": [
+        "257/347",
+        "106/45"
+      ]
+    },
+    {
+      "calculation": "Horizon residue series, boundary substitution and equal arms",
+      "id": 19,
+      "passed": true,
+      "value": [
+        "3/16",
+        -0.999999999999997
+      ]
+    },
+    {
+      "calculation": "Horizon cosine integral by composite Simpson quadrature",
+      "id": 20,
+      "passed": true,
+      "value": -1.0000000000000029
+    },
+    {
+      "calculation": "Horizon cosine integral by composite Simpson quadrature",
+      "id": 21,
+      "passed": true,
+      "value": -0.3906249999999981
+    },
+    {
+      "calculation": "Radial focusing weight",
+      "id": 22,
+      "passed": true,
+      "value": "2/81"
+    },
+    {
+      "calculation": "Clock example with divergent mean and unit limiting mass",
+      "id": 23,
+      "passed": true,
+      "value": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "3/4",
+          "2"
+        ],
+        [
+          "255/256",
+          "8"
+        ],
+        [
+          "4294967295/4294967296",
+          "32"
+        ]
+      ]
+    },
+    {
+      "calculation": "Nonuniform regulator decay",
+      "id": 24,
+      "passed": true,
+      "value": [
+        [
+          "1/1001",
+          "1/2",
+          "1000/1001"
+        ],
+        [
+          "1/1001",
+          "1/2",
+          "1000/1001"
+        ]
+      ]
+    },
+    {
+      "calculation": "Independent angular and radial cutoffs",
+      "id": 25,
+      "passed": true,
+      "value": [
+        [
+          252,
+          924,
+          3420,
+          13020
+        ],
+        [
+          30,
+          30,
+          30,
+          30
+        ],
+        278
+      ]
+    },
+    {
+      "calculation": "Product of generic noncommuting projections",
+      "id": 26,
+      "passed": true,
+      "value": [
+        "1/2",
+        "1/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "calculation": "Spectral Markov bound with a strict energy threshold",
+      "id": 27,
+      "passed": true,
+      "value": [
+        "52/25",
+        "57/25",
+        "3",
+        "36/25"
+      ]
+    },
+    {
+      "calculation": "Absolute mass of the disjoint cut",
+      "id": 28,
+      "passed": true,
+      "value": [
+        "3",
+        "130/49"
+      ]
+    },
+    {
+      "calculation": "Completing rows then appending unused negative entries",
+      "id": 29,
+      "passed": true,
+      "value": [
+        "-1/4",
+        "-1/2",
+        "-1",
+        "-4",
+        "-16",
+        "-25"
+      ]
+    },
+    {
+      "calculation": "Schur residual on the singular product fixture",
+      "id": 30,
+      "passed": true,
+      "value": {
+        "additional_independent_directions": 1,
+        "complete_for_supplied_connected_preparations": false,
+        "independent_product_indices": [
+          0,
+          1
+        ],
+        "rank_product": 2,
+        "rank_total": 3,
+        "residual_gram": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "2"
+          ],
+          [
+            "0",
+            "2",
+            "4"
+          ]
+        ],
+        "scope": "Only the supplied finite Gram data; no conclusion about omitted preparations"
+      }
+    },
+    {
+      "calculation": "Enlarging the product sample",
+      "id": 31,
+      "passed": true,
+      "value": [
+        [
+          [
+            "1"
+          ]
+        ],
+        [
+          [
+            "0"
+          ]
+        ]
+      ]
+    },
+    {
+      "calculation": "Kernel preservation without commutation",
+      "id": 32,
+      "passed": true,
+      "value": [
+        0,
+        1
+      ]
+    },
+    {
+      "calculation": "Affine rescaling of the classical clock",
+      "id": 33,
+      "passed": true,
+      "value": "13/3"
+    },
+    {
+      "calculation": "Power-law first and square-root moments",
+      "id": 34,
+      "passed": true,
+      "value": [
+        "257/347",
+        "257/302"
+      ]
+    },
+    {
+      "calculation": "Compact energy windows with divergent unrestricted cylinder trace",
+      "id": 35,
+      "passed": true,
+      "value": [
+        "1",
+        "8",
+        "32",
+        "96"
+      ]
+    },
+    {
+      "calculation": "Ground spectral projector and rank-one sandwich",
+      "id": 36,
+      "passed": true,
+      "value": [
+        2,
+        6,
+        0,
+        1,
+        3,
+        0,
+        4,
+        12,
+        0
+      ]
+    },
+    {
+      "calculation": "Connected Gaussian fourth moment",
+      "id": 37,
+      "passed": true,
+      "value": "8"
+    },
+    {
+      "calculation": "Second variation of g+g² and on-shell test modes",
+      "id": 38,
+      "passed": true,
+      "value": "33/80"
+    },
+    {
+      "calculation": "Angular multiplicity with a positive per-mode floor",
+      "id": 39,
+      "passed": true,
+      "value": [
+        5,
+        12,
+        32,
+        117,
+        437,
+        2597
+      ]
+    },
+    {
+      "calculation": "Parseval residual of an omitted direction",
+      "id": 40,
+      "passed": true,
+      "value": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "calculation": "Finite-reading projections on a proper clock support",
+      "id": 41,
+      "passed": true,
+      "value": [
+        "0",
+        "1/9",
+        "1/9",
+        "5/9",
+        "5/9"
+      ]
+    }
+  ],
+  "passed": true,
+  "schema": "null-cone-replay/v1"
+}

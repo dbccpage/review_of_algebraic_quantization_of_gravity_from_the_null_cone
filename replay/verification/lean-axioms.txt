@@ -1,0 +1,18 @@
+'NullConeAudit.weighted_cauchy_schwarz' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.cauchy_schwarz_area_clock_bound' depends on axioms: [propext]
+'NullConeAudit.sen_log_coefficient_and_fn23_consistency' does not depend on any axioms
+'NullConeAudit.cycle_variance_bound_and_sign_obstruction' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.zero_point_angular_sum_diverges' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.second_arg_invariant_pred_unbounded_and_penalty_bound' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.two_cutoff_mode_cost_bounds' does not depend on any axioms
+'NullConeAudit.infinite_mean_finite_cutoff_mass' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.spectral_markov_rank_bound' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.spectral_markov_rank_bound_le' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.given_rank_one_projector_sandwich' does not depend on any axioms
+'NullConeAudit.rank_one_projector_idempotent_of_unit' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.disjoint_product_l1_sum_factorizes' depends on axioms: [propext]
+'NullConeAudit.disjoint_cut_paired_zero_vs_neg_subset' depends on axioms: [propext]
+'NullConeAudit.int_additive_defect_vanishes_iff_zero' depends on axioms: [propext]
+'NullConeAudit.gram_orthogonal_residual_iff_in_span' depends on axioms: [propext, Quot.sound]
+'NullConeAudit.gram_example_schur_witness' depends on axioms: [propext]
