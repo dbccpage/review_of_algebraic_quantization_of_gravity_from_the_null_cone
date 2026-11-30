@@ -1,0 +1,32 @@
+{
+  "epsilon": 0.2,
+  "panels": 96,
+  "corner_area": 12.566370614359172,
+  "initial_affine_slope": 1.25,
+  "sky": [
+    {"solid_angle": 3.141592653589793, "log_area_density": 0.35, "z1": [0.0, 0.65, -0.15], "z2": [0.0, -0.25, 0.5]},
+    {"solid_angle": 9.42477796076938, "log_area_density": -0.20, "z1": [0.0, -0.30], "z2": [0.0, 0.20, 0.10]}
+  ],
+  "area_in_planck_units": 32.0,
+  "oscillator_levels": 3,
+  "clock_threshold": 0.85,
+  "other_area_ratios": [0.92, 1.08],
+  "max_angular_degree": 4,
+  "radial_basis": 5,
+  "symplectic_scale": 32.0,
+  "focusing_budget": 2.0,
+  "energy_bins": 128,
+  "inverse_temperature": 4.0,
+  "wave_end": 1.2,
+  "wave_mean": [0.12, -0.08],
+  "wave_covariance": [[0.016, 0.003], [0.003, 0.01]],
+  "pair_coupling": 0.2,
+  "horizon_arms": [26489122129.84347, 3.775134544279098e-11],
+  "transverse_smearing": 1.0,
+  "boost_rapidity": 0.8,
+  "shear_arm": [1.0, 0.2],
+  "schwarzschild_radius": 3.0,
+  "outer_wall_radius": 12.0,
+  "ads_radius": 1.0,
+  "ads_inverse_temperature": 0.8
+}

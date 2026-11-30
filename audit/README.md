@@ -8,14 +8,18 @@ The 83-page transcription contains **530 distinct standalone equation labels** a
 
 | Evidence in Rust | Display labels | What the entry means |
 |---|---:|---|
-| Calculated component | 29 | An identity, coefficient, matrix element or specialization of the display has an identified calculation. |
+| Calculated component | 73 | An identity, coefficient, matrix element or specialization of the display has an identified calculation. |
 | Finite diagnostic | 20 | A finite example tests a condition or a proposed inference associated with the display. |
 | Source locator alone | 3 | The replay locates the source passage. |
-| No mapped Rust calculation | 478 | The paper or the written review supplies the argument. This audit found no Rust replay of the displayed operation. |
+| No mapped Rust calculation | 434 | The paper or the written review supplies the argument. This audit found no Rust replay of the displayed operation. |
 
 The equation index gives the PDF page, exact source-unit ID, Rust row or test, and the scope of that evidence. The nine phrase checks in the optional source command can overlap the numerical and diagnostic categories. [Equation index](equations.csv) · [Pinned paper](../notes/paper.pdf) · [Complete dissection](../notes/dissection.md)
 
-## What we challenged
+## Reproductions from physical inputs
+
+The v0.2 library evolves an axisymmetric null surface, builds the ordered finite quantum clock and its transverse focusing modes, contracts the spin-2 and ghost heat traces on Schwarzschild, and solves both reflecting free graviton channels on global AdS₄. It also computes the separated metric covariance and quadratic Ricci source of an explicit Gaussian plane-wave family. At fixed input energy and cap, angular and radial refinements can be varied separately. The measurements show the rank of an area sector changing when the occupation cutoff increases. [Methods, assumptions and commands](../replay/NATIVE_CALCULATIONS.md) · [Default and refinement outputs](../replay/verification/native-results.json)
+
+## Review controls from the earlier edition
 
 | Paper calculation | Independent test and observed result | Limit |
 |---|---|---|
@@ -36,13 +40,13 @@ For (5.76) we chose uL uR = 1 and divided out c⊥. The closed value is −1/(uL
 | 30 | −9.358191667×10⁻¹⁴ | −9.357622969×10⁻¹⁴ | 1.90×10⁻¹⁸ | 6.08×10⁻⁵ |
 | 48 | +6.324512673×10⁻¹⁹ | −1.425164083×10⁻²¹ | 5.69×10⁻¹⁸ | 4.45×10² |
 
-The earlier absolute acceptance rule would accept all three, including the wrong sign. The revised rule requires the expected sign, relative agreement with the closed expression, and relative agreement between grids. It rejects the last two here. A third method or higher precision is needed to recover the tiny integral numerically there. The paper's closed expression survives this test.
+The earlier absolute acceptance rule would accept all three, including the wrong sign. The revised rule requires the expected sign, relative agreement with the closed expression, and relative agreement between grids. It rejects the last two here. The new residue expansion recovers −1.4251640827409352×10⁻²¹ at log-ratio 48. The old fixed-grid routine remains a test of when the quadrature loses the signal. [Implementation](../replay/src/amplitudes.rs)
 
 ## Where the physics remains open in this replay
 
-- **Reduction and quantization.** Sections 3–4 and Appendices A–B derive the null-boundary and corner symplectic structure and a reduced Hamiltonian. We have selected coordinate identities. The nonlinear observable algebra, faithfulness of the incoming embedding and operator domains of the exponentiated clock require other arguments. The paper gives a chosen-state GNS construction at (4.16)–(4.18). [Review §§2.2–2.4 and 4](../notes/dissection.md)
-- **Clock support and dimension.** Appendix C constructs a limit on its support. A bound on the actual regulated Gaussian and noncommuting clock that survives independent cutoff removal is needed for the intended state. Our mode counts label angular and radial modes; they do not scan unrestricted bosonic occupation. Finite compression inequalities alone cannot determine the diamond dimension. [Review for the author](../notes/review_for_the_authors.md)
-- **Entropy and the AdS spectrum.** Given the one-loop anomaly, measure and ensemble conversion, the replay obtains 106/45. It does not evaluate the fluctuation determinant. For the thermal trace the open step is an independently justified closed-gluing convergence rule for the gravitational amplitudes. The spectral conclusion conditional on a finite trace is a different step. [Conditional reconstruction](../notes/paper_rewritten.md)
+- **Reduction and quantization.** Sections 3–4 and Appendices A–B derive the null-boundary and corner symplectic structure and a reduced Hamiltonian. We now have optical evolution and finite ordered quantum clocks. The nonlinear observable algebra, faithfulness of the incoming embedding and operator domains of the exponentiated clock require other arguments. The paper gives a chosen-state GNS construction at (4.16)–(4.18). [Review §§2.2–2.4 and 4](../notes/dissection.md)
+- **Clock support and dimension.** Appendix C constructs a limit on its support. A bound on the actual regulated Gaussian and noncommuting clock that survives independent cutoff removal is needed for the intended state. We now count unrestricted bosonic occupations in a finite derived transverse spectrum. A uniform bound as both mode cutoffs are removed remains open. Finite compression inequalities alone cannot determine the diamond dimension. [Review for the author](../notes/review_for_the_authors.md)
+- **Entropy and the AdS spectrum.** The local Schwarzschild curvature traces give 53/45 and the paper’s replica and ensemble prescriptions yield 106/45. The full determinant, its zero modes and boundary contributions remain open. For the thermal trace the open step is an independently justified closed-gluing convergence rule for the gravitational amplitudes. The spectral conclusion conditional on a finite trace is a different step. [Conditional reconstruction](../notes/paper_rewritten.md)
 - **Formal scope.** For example, `disjoint_product_l1_sum_factorizes` factors a finite integer absolute sum, and `gram_example_schur_witness` concerns the displayed finite fixture. Both depend on `propext`. Across the 18 audited Lean declarations, three use no axioms, five use only `propext`, and ten use `propext` and `Quot.sound`. [Statements](../notes/proofs.lean) · [Kernel output](../replay/verification/lean-axioms.txt)
 
 ## Reproduce the audit
@@ -57,4 +61,6 @@ python replay/verification/compare.py results.json
 python audit/mutations.py
 ```
 
-The run passed 14 Rust tests, all 32 original Python assertions, all 41 Rust/Python result comparisons, and caught all three deliberate changes. The longer restored Python audit passed its six goals and 12 corruption controls, including its Lean kernel check. [Native values](../replay/verification/rust-results.json) · [Historical audit instructions](../editions/README.md)
+The earlier edition passed 14 Rust tests, all 32 original Python assertions, all 41 Rust/Python result comparisons, and caught all three deliberate changes. The longer restored Python audit passed its six goals and 12 corruption controls, including its Lean kernel check. [Native values](../replay/verification/rust-results.json) · [Historical audit instructions](../editions/README.md)
+
+The v0.2 standalone run passed **28 Rust tests**, including 14 new calculation tests, and all 41 comparisons with the Python reference. The measured outputs cover five characteristic grids, six input variations and the default coupled examples. [New calculation tests](../replay/tests/native_calculations.rs) · [Measurements](../replay/verification/native-results.json)

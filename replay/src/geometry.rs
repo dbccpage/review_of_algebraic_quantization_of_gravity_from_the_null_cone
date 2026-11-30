@@ -166,7 +166,8 @@ pub(crate) fn run(r: &mut Replay) {
         gauss.is_zero(),
         json!(gauss.to_string()),
     );
-    let corner = q(53, 45 * 16) * q(64, 1) * q(1, 2);
+    let heat = null_cone_replay::schwarzschild::heat_coefficient();
+    let corner = q(*heat.corner_log_area.numer(), *heat.corner_log_area.denom());
     let alpha = &corner + q(1, 2);
     let slope = q(2, 1) * &alpha;
     let parameter = &slope / (Q::one() + &slope);
