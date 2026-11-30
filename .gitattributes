@@ -1,0 +1,4 @@
+# The archived hashes bind exact bytes, including original line endings.
+notes/** -text
+editions/** -text
+replay/** -text

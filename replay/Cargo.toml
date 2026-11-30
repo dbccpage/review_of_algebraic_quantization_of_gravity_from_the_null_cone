@@ -1,6 +1,6 @@
 [package]
 name = "null-cone-replay"
-version = "0.1.0"
+version = "0.2.3"
 edition = "2021"
 description = "Finite exact and numerical replays for the null-cone quantization review"
 publish = false

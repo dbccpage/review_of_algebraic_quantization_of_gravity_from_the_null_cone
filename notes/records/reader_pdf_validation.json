@@ -1,0 +1,15 @@
+{
+  "schema": "reader-pdf-render-validation/v1",
+  "source_path": "5_dissection.md",
+  "source_sha256": "e446713b8a74fdf8c69dc392bd5e734d9bd4b7a7d0fa4b16008381f54a7d0765",
+  "source_sha256_prefix16": "e446713b8a74fdf8",
+  "output_path": "5_dissection.pdf",
+  "output_sha256": "54c49a4cbdd163ad5341674f0b5f6fe1d72966ca1da735e55d70c2fd119652b9",
+  "pages": 17,
+  "toolchain": "pandoc --mathml + playwright chromium + PyMuPDF/1.26.6",
+  "contact_sheet": "records/dissection_contact_sheet.png",
+  "limits": [
+    "Rendered with Pandoc MathML and local Chromium/Chrome print-to-PDF.",
+    "PDF typesetting checks formatting and character integrity, not mathematical validity."
+  ]
+}
