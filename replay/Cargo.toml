@@ -1,0 +1,17 @@
+[package]
+name = "null-cone-replay"
+version = "0.1.0"
+edition = "2021"
+description = "Finite exact and numerical replays for the null-cone quantization review"
+publish = false
+license-file = "LICENSE"
+
+[dependencies]
+nalgebra = { version = "0.33", default-features = false, features = ["std"] }
+num-bigint = "0.4"
+num-complex = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+sha2 = "0.10"
