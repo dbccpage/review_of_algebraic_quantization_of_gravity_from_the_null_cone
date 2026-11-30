@@ -12,17 +12,21 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def restore(destination, edition="review"):
+def restore(destination, edition="merged_review"):
     inventory = json.loads((ROOT / "editions/inventory.json").read_text())
     bundle = destination / inventory["directory"]
     # Validate every byte before creating any files in the destination.
     files = {}
-    with ZipFile(ROOT / "editions/original-blobs.zip") as blobs:
+    with (
+        ZipFile(ROOT / "editions/original-blobs.zip") as blobs,
+        ZipFile(ROOT / "editions/review-corrections.zip") as corrections,
+    ):
         for row in inventory["files"]:
             expected = row[edition]
             data = (ROOT / row["public"]).read_bytes()
             if digest(data) != expected:
-                data = blobs.read(expected)
+                archive = blobs if expected in blobs.namelist() else corrections
+                data = archive.read(expected)
             if digest(data) != expected:
                 raise ValueError(f"Invalid archived bytes for {row['source']}")
             files[bundle / row["source"]] = data
@@ -42,6 +46,6 @@ def restore(destination, edition="review"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path, help="new directory to create")
-    parser.add_argument("--edition", choices=["main", "review"], default="review")
+    parser.add_argument("--edition", choices=["main", "review", "merged_review"], default="merged_review")
     args = parser.parse_args()
     print(restore(args.destination.resolve(), args.edition))

@@ -42,7 +42,7 @@
     "kind": "python",
     "artifact": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
-      "sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
+      "sha256": "e3be8ab270769e5e8e39d612736190a64134c710fa51f2b54f502ef75aabf23f",
       "anchor": "main_replay"
     },
     "scope": "Executable symbolic, numerical, relational-custody, and receipt-bound evaluation suite."
@@ -133,10 +133,10 @@
     "kind": "implemented_finite_route",
     "owner": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
-      "sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
+      "sha256": "e3be8ab270769e5e8e39d612736190a64134c710fa51f2b54f502ef75aabf23f",
       "anchor": "main_replay"
     },
-    "input_contract": "26 layered claims + 5_dissection.md + 6_review_for_the_authors.md",
+    "input_contract": "27 layered claims + 5_dissection.md + 6_review_for_the_authors.md",
     "output_contract": "ALL PASS exit 0, check_execution_receipt.json, and Lean 4 standard-axiom check",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
@@ -149,7 +149,7 @@
       "scalar": "Exact rationals (SymPy/Fraction/Lean 4 Nat-Int) and IEEE-754 quadrature cross-checks to 1e-10",
       "quotient": "Modulo pure-state extension and fixed-resolution regulator L",
       "positivity": "Cauchy-Schwarz, positive DeWitt metric (4.21c), and PSD Schur complements verified",
-      "composition": "26 layered claims compose via depends_on into 6 goals in 2_dag.json",
+      "composition": "27 layered claims compose via depends_on into 6 goals in 2_dag.json",
       "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline"
     },
     "scope": "Finite/symbolic verification of local calculations, bounded countermodels, and custody joins.",

@@ -1,6 +1,6 @@
 """Deterministic replay, --emit-receipt, --selftest, and --pdf gate for Chandrasekaran (2026) dissection.
 
-    py -3.12 8_checks.py                  replay all 26 claims and 6 goals
+    py -3.12 8_checks.py                  replay all 27 claims and 6 goals
     py -3.12 8_checks.py --emit-receipt   replay all checks and emit records/check_execution_receipt.json + earned reviews
     py -3.12 8_checks.py --selftest       run 12 corruption/mutation traps and confirm each fails closed
     py -3.12 8_checks.py --pdf            build 5_dissection.pdf from 5_dissection.md via Pandoc MathML + Chromium + PyMuPDF
@@ -205,7 +205,7 @@ def reconstruct_paper_md_from_units(units_rows: list[dict]) -> str:
     return PAPER_FRONTMATTER + "\n".join(md_pages)
 
 
-# ------------------------------------------------------------------ 26 claim checks
+# ------------------------------------------------------------------ 27 claim checks
 
 @check
 def source_custody_and_quotes(
@@ -636,14 +636,33 @@ def schwarzschild_sen_log_coefficient(slack: float = 1.0):
     alpha = c_anom + sp.Rational(1, 2)
     q_val = sp.Rational(257, 302)
     x2_val = sp.Rational(257, 347)
-    x_num = math.sqrt(257 / 347)
+    t = sp.Symbol("t", positive=True)
+    density = alpha * t ** (alpha - 1)
+    mean_t = sp.integrate(t * density, (t, 0, 1))
+    mean_root_t = sp.integrate(sp.sqrt(t) * density, (t, 0, 1))
+    slack_sq = sp.Rational(str(slack)) ** 2
     return [
         (sp.simplify(lhs_g - rhs_g) == 0, "(5.67b) Gauss equation verified on spherical cut"),
-        (alpha / (alpha + 1) == x2_val and alpha / (alpha + sp.Rational(1, 2)) == q_val, "Power-law CDF moments realize x^2 and q at the same exponent"),
-        (c_anom == sp.Rational(106, 45), "(5.67c) conformal anomaly coefficient = 106/45"),
+        (mean_t == x2_val and mean_root_t == q_val, "Power-law CDF moments realize x^2 and q at the same exponent"),
+        (c_anom == sp.Rational(106, 45), "(5.67c) supplied corner term gives logarithmic coefficient 106/45"),
         (alpha == sp.Rational(257, 90) and sp.simplify(q_val / (1 - q_val) - 2 * alpha) == 0, "(5.68) q = 257/302"),
         (sp.simplify(q_val / (2 * (1 - q_val)) - sp.Rational(1, 2) - sp.Rational(106, 45)) == 0, "(5.69) fixed-mass Sen coefficient = 106/45"),
-        (sp.simplify(2 * x2_val / (1 + x2_val) - q_val) == 0 and float(q_val) <= x_num / slack, f"fn.23 asymptotic saddle x^2=257/347 (x={x_num:.4f}) satisfies (5.61) and (5.54b) q <= x"),
+        (sp.simplify(2 * x2_val / (1 + x2_val) - q_val) == 0 and q_val**2 * slack_sq <= x2_val < q_val, "fn.23 x^2=257/347 satisfies (5.61) and both moment bounds"),
+    ]
+
+
+@check
+def schwarzschild_saddle_source_passages(transcription=PAPER_MD):
+    pages = re.search(r"<!-- PDF Page 48 -->(.*?)<!-- PDF Page 50 -->", transcription, re.S)
+    paper = flat(pages.group(1)) if pages else ""
+    return [
+        ("we use the same Schwarzschild interior on each of the n copies" in paper
+         and "The smooth bulk and cap contributions to the logarithm therefore cancel, "
+             "leaving only the change in opening angle at S" in paper,
+         "Section 5.3 attributes cancellation to cyclic and separate closures at fixed area"),
+        ("we expand the reduced action about the Schwarzschild background" in paper
+         and "Using the Gauss equation at Rab = 0 and marginality (5.51)" in paper,
+         "Section 5.3 identifies the background and the marginality used at the cut"),
     ]
 
 

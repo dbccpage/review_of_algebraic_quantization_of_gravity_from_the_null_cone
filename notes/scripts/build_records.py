@@ -32,7 +32,7 @@ from apps.codex_papers.domain.models.paper_typing import (
 
 REL_DIR = "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone"
 NS = uuid.UUID("7f3b8c90-9f5c-4c36-8a2b-1c82b6f4e901")
-CRITICAL_CLAIM_IDS = frozenset({"C7b", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14"})
+CRITICAL_CLAIM_IDS = frozenset({"C7b", "C7", "C8", "C9", "C10", "C11", "C11a", "C12", "C13", "C14"})
 
 
 def sha(rel: str) -> str:
@@ -136,10 +136,15 @@ def build_typed_payload(dag: dict, receipt: dict | None = None) -> dict:
                 if c["kind"] == "lean"
                 else f"{REL_DIR}/8_checks.py#{c['check']}"
             )
+            method = "lean_kernel" if c["kind"] == "lean" else "finite_test"
+            if c["check"] == "schwarzschild_saddle_source_passages":
+                method = "citation_review"
+                ev_loc = f"{REL_DIR}/3_paper.pdf#page=48"
+                ev_sha = pdf_sha
             ev = ReviewEvidence(
                 locator=ev_loc,
                 sha256=ev_sha,
-                method="lean_kernel" if c["kind"] == "lean" else "finite_test",
+                method=method,
                 scope=(
                     c["rests_on"] + ". Execution checks cited passages and diagnostics only. "
                     "Assessment of the gravitational argument is a source-based judgment."
@@ -312,7 +317,7 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
                 "scalar": "Exact rationals (SymPy/Fraction/Lean 4 Nat-Int) and IEEE-754 quadrature cross-checks to 1e-10",
                 "quotient": "Modulo pure-state extension and fixed-resolution regulator L",
                 "positivity": "Cauchy-Schwarz, positive DeWitt metric (4.21c), and PSD Schur complements verified",
-                "composition": "26 layered claims compose via depends_on into 6 goals in 2_dag.json",
+                "composition": f"{len(dag['claims'])} layered claims compose via depends_on into {len(dag['goals'])} goals in 2_dag.json",
                 "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline",
             },
             "scope": "Finite/symbolic verification of local calculations, bounded countermodels, and custody joins.",

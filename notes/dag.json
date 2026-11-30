@@ -25,7 +25,7 @@
         "C1", "C3", "C4", "C5", "C6",
         "C7a", "C7b", "C7c", "C7",
         "C8a", "C8", "C9a", "C9",
-        "C10", "C11", "C12a", "C12b", "C12",
+        "C10", "C11", "C11a", "C12a", "C12b", "C12",
         "C13a", "C13", "C14", "C15", "C16"
       ],
       "done_when": [
@@ -44,7 +44,7 @@
         "C2", "C3", "C4", "C5", "C6",
         "C7a", "C7b", "C7c", "C7",
         "C8a", "C8", "C9a", "C9",
-        "C10", "C11", "C12a", "C12b", "C12",
+        "C10", "C11", "C11a", "C12a", "C12b", "C12",
         "C13a", "C13", "C14", "C15"
       ],
       "done_when": [
@@ -61,7 +61,7 @@
         "C2", "C3", "C4", "C5", "C6",
         "C7a", "C7b", "C7c", "C7",
         "C8a", "C8", "C9a", "C9",
-        "C10", "C11", "C12a", "C12b", "C12",
+        "C10", "C11", "C11a", "C12a", "C12b", "C12",
         "C13a", "C13", "C14"
       ],
       "done_when": [
@@ -74,7 +74,7 @@
       "id": "G4",
       "want": "Short public-facing summary posts bound to verified claims.",
       "output": "4_replies.md",
-      "needs": ["C1", "C6", "C7b", "C7", "C8", "C9", "C11", "C12", "C14"],
+      "needs": ["C1", "C6", "C7b", "C7", "C8", "C9", "C11", "C11a", "C12", "C14"],
       "done_when": [
         "each post <= 500 characters",
         "final post leaves >= 100 characters for link",
@@ -339,14 +339,30 @@
       "role": "shows",
       "basis": "witnessed",
       "kind": "derived",
-      "depends_on": ["C1", "C8"],
+      "depends_on": ["C1"],
       "check": "schwarzschild_sen_log_coefficient",
-      "says": "The one-loop determinant ratio in (5.67c) cancels smooth bulk and cap terms and retains the corner Euler term. Its coefficient 106/45, the measure shift alpha = 257/90, q = 257/302 and the fixed-mass conversion agree. Footnote 23 gives x^2 = 257/347, compatible with fixing the limiting ratio along a scaling family. Applying the saddle result to the full projected trace requires ensemble and saddle control.",
+      "says": "Given the corner contribution in (5.67c), the logarithmic coefficient is 106/45. The measure shift gives alpha = 257/90 and the fixed-mass conversion gives 106/45. For the example CDF t^alpha on [0,1], E[t] = x^2 = 257/347 and E[sqrt(t)] = q = 257/302, consistent with footnote 23.",
       "assumptions": [
-        "Marginality on the smooth Schwarzschild saddle and smooth-term cancellation in the one-loop logarithmic determinant ratio."
+        "Use the corner term 53/(45(4 pi)^2) times 8 pi times the integrated cut curvature 8 pi, multiplying log(s_b^(1/2)).",
+        "Use the area measure and fixed-mass change of variables of (5.66)-(5.69). The stated CDF specifies the moment example."
       ],
-      "rests_on": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency",
-      "defeated_by": "A different logarithmic contribution in the declared one-loop ratio, or an ensemble estimate controlling the full projected trace."
+      "rests_on": "3_paper.pdf pp. 48-49, eqs. (5.66)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency",
+      "defeated_by": "A failed coefficient, conversion or moment identity on the stated inputs."
+    },
+    {
+      "id": "C11a",
+      "layer": "application_condition",
+      "role": "assumes",
+      "basis": "witnessed",
+      "kind": "reading",
+      "depends_on": ["C1", "C8", "C11"],
+      "check": "schwarzschild_saddle_source_passages",
+      "says": "The paper compares cyclic and separate closures of the same Schwarzschild interiors at fixed area. It argues that the smooth bulk and cap terms cancel and applies marginality at the cut. Extending the saddle coefficient to the full clock-projected trace requires control of the ensemble and the contributions away from that saddle.",
+      "assumptions": [
+        "Read the one-loop expansion about the marginal Schwarzschild background and the stated fixed-area comparison in Section 5.3."
+      ],
+      "rests_on": "3_paper.pdf pp. 48-49, eqs. (5.66)-(5.69); 5_dissection.md section 4.8",
+      "defeated_by": "A different prescription in the cited text, or an argument that controls the other contributions to the full projected trace."
     },
     {
       "id": "C12a",

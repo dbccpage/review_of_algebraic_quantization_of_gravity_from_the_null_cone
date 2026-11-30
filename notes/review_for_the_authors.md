@@ -91,7 +91,7 @@ Could you specify the full prescription for (6.13), including the finite local t
 
 ## How to check this letter
 
-- `py -3.12 checks.py` executes 26 scoped Python check suites covering `paper.pdf` / `paper.md` / `records/source_units.jsonl` custody, SymPy checks of `(2.4c)`, `(3.25f)–(3.27)`, `(4.21a)–(4.21c)`, `(4.33)–(4.34)`, `(5.29)`, `(5.67b)–(5.69)`, and `(5.76)–(5.77b)`, exact `Fraction` counterexamples and `scripts/gram_audit.py` Schur certificates, relational verification of `records/reference_ledger.yaml` against `source_units.jsonl`, receipt-gated `TypedClaim` staleness propagation, and `proofs.lean` / Rust DAG checks.
+- `py -3.12 checks.py` executes 27 scoped Python check suites covering `paper.pdf` / `paper.md` / `records/source_units.jsonl` custody, SymPy checks of `(2.4c)`, `(3.25f)–(3.27)`, `(4.21a)–(4.21c)`, `(4.33)–(4.34)`, `(5.29)`, `(5.67b)–(5.69)`, and `(5.76)–(5.77b)`, exact `Fraction` counterexamples and `scripts/gram_audit.py` Schur certificates, relational verification of `records/reference_ledger.yaml` against `source_units.jsonl`, receipt-gated `TypedClaim` staleness propagation, and `proofs.lean` / Rust DAG checks.
 - `py -3.12 paper_rewritten_checks.py` runs 32 independent checks for the conditional reconstruction in `paper_rewritten.md`.
 - `lean proofs.lean` checks 18 bounded finite-carrier theorems under Core Lean 4.33.0 (`#print axioms` standard axioms only).
 

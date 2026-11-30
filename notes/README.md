@@ -11,7 +11,7 @@ The executable checks verify selected identities and finite-model diagnostics. C
 | File | Role |
 |---|---|
 | `README.md` | This guide, epistemic rules, 7-dimension coverage, and replay commands. |
-| `dag.json` | Machine-readable goals (`G1`–`G6`), layered atomic claims (`26` total: `C1`–`C18` plus `C7a`–`C13a`) with `depends_on` edges and explicit `assumptions`, withdrawn claims (`W1`–`W8`), and file inventory. |
+| `dag.json` | Machine-readable goals (`G1`–`G6`), layered atomic claims (`27` total: `C1`–`C18` plus `C7a`–`C13a`) with `depends_on` edges and explicit `assumptions`, withdrawn claims (`W1`–`W8`), and file inventory. |
 | `paper.pdf`, `paper.md` | Pinned 83-page source PDF as dissected (`d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`) and full PyMuPDF reading edition bound to `records/source_units.jsonl`. |
 | `replies.md` | Six short summary posts (`<= 500` chars each), bound to `dag.json` IDs. |
 | `dissection.md`, `dissection.pdf` | Back-to-front 6-section reader dissection and typeset PDF bound by `source-sha256`. |
@@ -29,12 +29,20 @@ The executable checks verify selected identities and finite-model diagnostics. C
 | Coverage dimension | Recorded state |
 |---|---|
 | 1. Source transcription | 83 / 83 pages extracted via PyMuPDF (`records/source_units.jsonl`, `6,614` lines, SHA-256 verified against `paper.md` and `records/source_manifest.json`). |
-| 2. Claim decomposition | 26 layered atomic claims (`C1`–`C18` plus `C7a`–`C13a`) in `dag.json` with explicit `depends_on` edges + receipt-bound Pydantic `TypedClaim` records in `records/typed_claim_reviews.json`. |
+| 2. Claim decomposition | 27 layered atomic claims (`C1`–`C18` plus `C7a`–`C13a`) in `dag.json` with explicit `depends_on` edges + receipt-bound Pydantic `TypedClaim` records in `records/typed_claim_reviews.json`. |
 | 3. Assumption accounting | 15 dependencies and scope conditions in `dissection.md` §3 + 2-column ledger in `paper_rewritten.md`. |
 | 4. Citation support | 84 / 84 references `[1]`–`[84]` and 141 in-text citations verified by full relational join against `records/source_units.jsonl`; primary-source claim support remains unverified. |
-| 5. Proof / computation scope | 18 core Lean 4 theorems (`proofs.lean`) + 26 Python check suites (`checks.py`, with `scripts/gram_audit.py`) + 32 clean-room checks (`paper_rewritten_checks.py`). |
+| 5. Proof / computation scope | 18 core Lean 4 theorems (`proofs.lean`) + 27 Python check suites (`checks.py`, with `scripts/gram_audit.py`) + 32 clean-room checks (`paper_rewritten_checks.py`). |
 | 6. Empirical / numerical support | Analytic contour residue + quadrature cross-checks on `(5.76)`, truncation/small-$g$ checks on `(4.33)`, exact rational checks on `106/45`, `257/302`, `257/347`. |
 | 7. Reader presentation | `dissection.md` -> `dissection.pdf` (6-section conformance + `source-sha256` binding + visual contact sheet). |
+
+## Schwarzschild claims C11 and C11a
+
+- **Statement** C11 computes the coefficient and moments conditional on the corner contribution. C11a records the paper’s argument for that contribution and asks what controls the full projected trace.
+- **Holds On (Terms)** C11 takes the term in (5.67c), the measure and mass conversions, and the example CDF as inputs. C11a concerns the fixed-area comparison on the marginal Schwarzschild saddle in §5.3.
+- **Discharges / Extends** The arithmetic check evaluates the coefficient and integrates the two moments exactly. The citation check locates the background, cancellation and marginality passages.
+- **Counterexamples / Excluded Scope** Adding a second positive contribution with different area dependence preserves the calculation for the first contribution while changing their sum. This obstructs inferring the full-trace scaling from a single saddle without a bound on the other contributions. Whether the gravitational trace admits such terms remains open.
+- **Lean / Rust / Receipt Pointers** The Lean helper `sen_log_coefficient_and_fn23_consistency` checks integer identities. The execution receipt names the distinct Python checks for C11 and C11a. [Lean statements](proofs.lean) · [Claim records](dag.json) · [Receipt](records/check_execution_receipt.json)
 
 ## Run the checks
 

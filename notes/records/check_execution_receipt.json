@@ -4,13 +4,13 @@
   "source_pdf_file": "3_paper.pdf",
   "source_pdf_sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
   "checks_file": "8_checks.py",
-  "checks_sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
+  "checks_sha256": "e3be8ab270769e5e8e39d612736190a64134c710fa51f2b54f502ef75aabf23f",
   "lean_file": "8_proofs.lean",
   "lean_sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
   "rewritten_checks_file": "7_paper_rewritten_checks.py",
   "rewritten_checks_sha256": "691dda2eab837c94ea2be28e8d34ad8045ef86aa0e79ce9e847c8fd8893cc4cd",
   "dag_file": "2_dag.json",
-  "dag_sha256": "434db0d7663aca9b9af0543ae70beafcaaa1eef8fc68af8f00022e9aa4597c15",
+  "dag_sha256": "52356897423081207d2c28b839964b7a55057484b323cb9896b2e0f6cd421720",
   "all_passed": true,
   "claims_passed": [
     "C1",
@@ -29,6 +29,7 @@
     "C9",
     "C10",
     "C11",
+    "C11a",
     "C12a",
     "C12b",
     "C12",
@@ -156,10 +157,17 @@
     },
     "C11": {
       "claim_uuid": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
-      "claim_content_sha256": "456167157c2871a14be6349d426bbb4b87a1f4122c14211ff1e477a8e44eca98",
+      "claim_content_sha256": "a30edfda4cf51b7f855a13fb10d6080b5245a60884308c58235fca14d9882bd7",
       "check": "schwarzschild_sen_log_coefficient",
       "passed": true,
       "checks_count": 6
+    },
+    "C11a": {
+      "claim_uuid": "ee1a6c30-497e-5b5e-b6f9-52f42487fafe",
+      "claim_content_sha256": "0755e3043fbbb007583964f622bebcb32b15f06580c0f637a13b66dd04dc42a0",
+      "check": "schwarzschild_saddle_source_passages",
+      "passed": true,
+      "checks_count": 2
     },
     "C12a": {
       "claim_uuid": "6366e89c-238b-5184-8bca-c7b3ef7e562a",
