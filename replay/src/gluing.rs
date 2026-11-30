@@ -25,6 +25,23 @@ fn endpoint_resolution(left: &M, right: &M, cross: &M) -> f64 {
     32.0 * f64::EPSILON * left.nrows() as f64 * block_scale
 }
 
+// Check whether the Hessian stays positive at the resolution of its input blocks.
+// The shifted form only tests the margin. Integrate using the original Hessian.
+fn positive_at_resolution(
+    form: &M,
+    resolution: f64,
+    integral: &str,
+) -> Result<Cholesky<f64, Dyn>, String> {
+    let mut shifted = form.clone();
+    for i in 0..shifted.nrows() {
+        shifted[(i, i)] -= resolution;
+    }
+    positive(&shifted).map_err(|_| {
+        format!("{integral} is nonpositive or its positivity is unresolved at endpoint precision")
+    })?;
+    positive(form)
+}
+
 #[derive(Clone)]
 pub struct Kernel {
     left: M,
@@ -35,7 +52,7 @@ pub struct Kernel {
     log_norm: f64,
     // Exact coordinate translations of the quadratic action on every input slice.
     free_axes: Vec<bool>,
-    closure_resolution: f64,
+    endpoint_resolution: f64,
 }
 impl Kernel {
     /// One time slice of the Euclidean action with endpoint trapezoidal
@@ -61,7 +78,7 @@ impl Kernel {
             .collect();
         Ok(Self {
             free_axes,
-            closure_resolution: endpoint_resolution(&left, &left, &cross),
+            endpoint_resolution: endpoint_resolution(&left, &left, &cross),
             right: left.clone(),
             left,
             cross,
@@ -75,7 +92,11 @@ impl Kernel {
         if self.right.shape() != next.left.shape() {
             return Err("incompatible cut dimensions".into());
         }
-        let chol = positive(&(&self.right + &next.left))?;
+        // Both endpoints can already be Schur complements of earlier cuts.
+        let inherited_resolution = self.endpoint_resolution + next.endpoint_resolution;
+        let shared = &self.right + &next.left;
+        let chol =
+            positive_at_resolution(&shared, inherited_resolution, "shared Gaussian boundary")?;
         let j = &self.j_right + &next.j_left;
         let linear = chol.solve(&j);
         let right_solve = chol.solve(&next.cross);
@@ -90,9 +111,7 @@ impl Kernel {
                 .zip(&next.free_axes)
                 .map(|(&a, &b)| a && b)
                 .collect(),
-            closure_resolution: self.closure_resolution
-                + next.closure_resolution
-                + endpoint_resolution(&left, &right, &cross),
+            endpoint_resolution: inherited_resolution + endpoint_resolution(&left, &right, &cross),
             left: (&left + left.transpose()) * 0.5,
             right: (&right + right.transpose()) * 0.5,
             cross,
@@ -148,16 +167,7 @@ impl Kernel {
             return Err("closed Gaussian has a translational zero mode".into());
         }
         let closed = &self.left + &self.right - &self.cross - self.cross.transpose();
-        // Use the scales before cancellation, including the blocks of earlier slices.
-        // The shifted form is only a resolution check. The integral uses the original.
-        let mut resolved = closed.clone();
-        for i in 0..resolved.nrows() {
-            resolved[(i, i)] -= self.closure_resolution;
-        }
-        positive(&resolved).map_err(|_| {
-            "closed Gaussian is nonpositive or its positivity is unresolved at endpoint precision"
-        })?;
-        let chol = positive(&closed)?;
+        let chol = positive_at_resolution(&closed, self.endpoint_resolution, "closed Gaussian")?;
         let j = &self.j_left + &self.j_right;
         finite(
             self.log_norm
@@ -203,7 +213,7 @@ impl Kernel {
             j_right: self.j_left.clone(),
             log_norm: self.log_norm,
             free_axes: self.free_axes.clone(),
-            closure_resolution: self.closure_resolution,
+            endpoint_resolution: self.endpoint_resolution,
         };
         let log_double = self.glue(&reflected)?.log_trace()?;
         let b = M::from_row_slice(

@@ -748,3 +748,80 @@ fn weak_shear_sources_retain_the_relative_boost_signal() {
     assert_eq!(strong.expectation, 0.0);
     assert_eq!(strong.boosted_expectation, 0.0);
 }
+
+#[test]
+fn open_sewing_checks_the_shared_hessian_before_integrating() {
+    use null_cone_replay::gluing::Kernel;
+    let eye = DMatrix::identity(2, 2);
+    let zero = DVector::zeros(2);
+    let k = DMatrix::from_row_slice(2, 2, &[0.0, 1.0, 1.0, -1.5]);
+    // D/scale = [[2, 1], [1, 1/2]] + shift I. The unshifted null vector is (1, -2).
+    for scale in [2.0_f64.powi(-40), 1.0, 2.0_f64.powi(40)] {
+        let slice = |shift: f64| {
+            Kernel::time_slice(
+                &(&eye * scale),
+                &((&k + &eye * shift) * scale),
+                &zero,
+                1.0,
+                1.0,
+            )
+            .unwrap()
+        };
+        let resolved_shift = 0.01;
+        let positive = slice(resolved_shift);
+        let log_amplitude = positive
+            .glue(&positive)
+            .unwrap()
+            .log_amplitude(&zero, &zero)
+            .unwrap();
+        // det(D) = scale^2 * shift * (2.5 + shift).
+        let expected =
+            (scale / (2.0 * PI)).ln() - 0.5 * (resolved_shift * (2.5 + resolved_shift)).ln();
+        near(log_amplitude, expected, 0.0, 1e-13);
+        for shift in [0.0, -0.01] {
+            let bad = slice(shift);
+            assert!(
+                bad.glue(&bad).is_err(),
+                "accepted shift {shift} at scale {scale}"
+            );
+        }
+    }
+}
+
+#[test]
+fn repeated_open_sewing_checks_the_inherited_endpoint_precision() {
+    use null_cone_replay::gluing::Kernel;
+    let zero = DVector::zeros(1);
+    let slice = |shift: f64| {
+        Kernel::time_slice(
+            &DMatrix::from_element(1, 1, 2.0),
+            &DMatrix::from_element(1, 1, -2.0 + shift),
+            &zero,
+            1.0,
+            1.0,
+        )
+        .unwrap()
+    };
+    // With two slices the one internal pivot is 2. With three slices the
+    // unreduced internal matrix has diagonal 2+shift and off-diagonal -2.
+    let two = slice(0.0).repeat(2).unwrap();
+    near(
+        two.log_amplitude(&zero, &zero).unwrap(),
+        -0.5 * PI.ln(),
+        0.0,
+        5e-15,
+    );
+    let shift = 1.0 / 32.0;
+    let three = slice(shift).repeat(3).unwrap();
+    let determinant = shift * (4.0 + shift);
+    let expected = (2.0 * PI).ln() - 1.5 * PI.ln() - 0.5 * determinant.ln();
+    near(
+        three.log_amplitude(&zero, &zero).unwrap(),
+        expected,
+        0.0,
+        2e-14,
+    );
+    for shift in [0.0, -1.0 / 32.0, 2.0_f64.powi(-49)] {
+        assert!(slice(shift).repeat(3).is_err(), "accepted shift {shift}");
+    }
+}
